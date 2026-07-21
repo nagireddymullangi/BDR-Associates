@@ -1,0 +1,3436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Chartered Accountant firm offering audit, tax, GST, and advisory services. Trusted financial experts for your business growth.">
+    <meta name="keywords" content="Chartered Accountant, CA, Tax, GST, Audit, Financial Advisory, Income Tax, Accounting">
+    <meta name="author" content="CA Firm">
+    <title>BDR Associates | Chartered Accountants</title>
+    <style>
+        /* ==================== CSS RESET & BASE ==================== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #1a3a5c;
+            --secondary-blue: #2c5f8a;
+            --accent-green: #2e7d32;
+            --accent-gold: #c69c2c;
+            --light-bg: #f5f7fa;
+            --white: #ffffff;
+            --dark-text: #333333;
+            --gray-text: #666666;
+            --light-gray: #e0e0e0;
+            --gradient-blue: linear-gradient(135deg, #1a3a5c 0%, #2c5f8a 100%);
+            --shadow: 0 4px 15px rgba(0,0,0,0.1);
+            --shadow-hover: 0 8px 30px rgba(0,0,0,0.15);
+            --transition: all 0.3s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--accent-gold);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--gray-text);
+            font-size: 1.1rem;
+            margin-top: 15px;
+        }
+
+        /* ==================== TOP BAR ==================== */
+        .top-bar {
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: 8px 0;
+            font-size: 0.85rem;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-left a {
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .top-bar-left a:hover {
+            color: var(--accent-gold);
+        }
+
+        .top-bar-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .social-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            font-size: 0.8rem;
+        }
+
+        .social-icon:hover {
+            background: var(--accent-gold);
+            transform: translateY(-2px);
+        }
+
+        /* ==================== HEADER / NAVBAR ==================== */
+        .header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 0;
+        }
+
+        .logo-icon {
+            width: 55px;
+            height: 55px;
+            background: var(--gradient-blue);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.4rem;
+            font-style: italic;
+            position: relative;
+        }
+
+        .logo-icon::after {
+            content: '';
+            position: absolute;
+            bottom: 3px;
+            right: 3px;
+            width: 12px;
+            height: 12px;
+            background: var(--accent-gold);
+            border-radius: 50%;
+        }
+
+        .logo-text h1 {
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            font-size: 0.75rem;
+            color: var(--gray-text);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Navigation */
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 0;
+        }
+
+        .nav-menu > li {
+            position: relative;
+        }
+
+        .nav-menu > li > a {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 22px 14px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--dark-text);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 3px solid transparent;
+            transition: var(--transition);
+        }
+
+        .nav-menu > li > a:hover,
+        .nav-menu > li > a.active {
+            color: var(--primary-blue);
+            border-bottom-color: var(--accent-gold);
+        }
+
+        .dropdown-arrow {
+            font-size: 0.6rem;
+            transition: transform 0.3s ease;
+        }
+
+        /* Dropdown Menus */
+        .dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: var(--white);
+            min-width: 260px;
+            box-shadow: var(--shadow-hover);
+            border-top: 3px solid var(--accent-gold);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: var(--transition);
+            z-index: 100;
+            border-radius: 0 0 8px 8px;
+        }
+
+        .nav-menu > li:hover > .dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .nav-menu > li:hover > a .dropdown-arrow {
+            transform: rotate(180deg);
+        }
+
+        .dropdown li a {
+            display: block;
+            padding: 12px 20px;
+            font-size: 0.88rem;
+            color: var(--dark-text);
+            border-bottom: 1px solid #f0f0f0;
+            transition: var(--transition);
+        }
+
+        .dropdown li:last-child a {
+            border-bottom: none;
+        }
+
+        .dropdown li a:hover {
+            background: var(--light-bg);
+            color: var(--primary-blue);
+            padding-left: 28px;
+        }
+
+        /* Mega Dropdown for sub-items */
+        .dropdown .has-sub {
+            position: relative;
+        }
+
+        .dropdown .has-sub > a::after {
+            content: '›';
+            float: right;
+            font-size: 1.2rem;
+        }
+
+        .sub-dropdown {
+            position: absolute;
+            left: 100%;
+            top: 0;
+            background: var(--white);
+            min-width: 240px;
+            box-shadow: var(--shadow-hover);
+            border-top: 3px solid var(--secondary-blue);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateX(10px);
+            transition: var(--transition);
+            border-radius: 0 8px 8px 0;
+        }
+
+        .dropdown .has-sub:hover > .sub-dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 1001;
+        }
+
+        .menu-toggle span {
+            width: 28px;
+            height: 3px;
+            background: var(--primary-blue);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        .menu-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        /* ==================== HERO SLIDER ==================== */
+        .hero-slider {
+            position: relative;
+            height: 550px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #e8f0fe 0%, #d4e4f7 50%, #c5d9f0 100%);
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            display: flex;
+            align-items: center;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide-content {
+            padding: 0 60px;
+            max-width: 60%;
+            z-index: 2;
+        }
+
+        .slide-content h2 {
+            font-size: 3rem;
+            color: var(--primary-blue);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .slide-content p {
+            font-size: 1.2rem;
+            color: var(--gray-text);
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease;
+        }
+
+        .slide-content .btn {
+            animation: fadeInUp 1.2s ease;
+        }
+
+        .slide-image {
+            position: absolute;
+            right: 5%;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 400px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .slide-image svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Slider Controls */
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.8);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            z-index: 10;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .slider-btn:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .slider-btn.prev { left: 20px; }
+        .slider-btn.next { right: 20px; }
+
+        .slider-dots {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .slider-dots .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(26,58,92,0.3);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-dots .dot.active {
+            background: var(--primary-blue);
+            transform: scale(1.2);
+        }
+
+        /* ==================== BUTTONS ==================== */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--secondary-blue);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background: var(--accent-gold);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: #b08a1f;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary-blue);
+            color: var(--primary-blue);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        /* ==================== FEATURES STRIP ==================== */
+        .features-strip {
+            background: var(--white);
+            padding: 40px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            position: relative;
+            z-index: 5;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 12px;
+            border: 1px solid #eee;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: var(--accent-gold);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .feature-icon svg {
+            width: 50px;
+            height: 50px;
+            fill: var(--primary-blue);
+        }
+
+        .feature-card h3 {
+            font-size: 1rem;
+            color: var(--dark-text);
+            margin-top: 10px;
+        }
+
+        /* ==================== ABOUT SECTION ==================== */
+        .about-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .about-image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image-placeholder::before {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border: 3px solid rgba(255,255,255,0.15);
+            border-radius: 50%;
+            top: -50px;
+            right: -50px;
+        }
+
+        .about-image-placeholder::after {
+            content: '';
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border: 3px solid rgba(255,255,255,0.1);
+            border-radius: 50%;
+            bottom: -30px;
+            left: -30px;
+        }
+
+        .about-image-placeholder svg {
+            width: 150px;
+            height: 150px;
+            fill: rgba(255,255,255,0.3);
+        }
+
+        .experience-badge {
+            position: absolute;
+            bottom: 30px;
+            left: -20px;
+            background: var(--accent-gold);
+            color: var(--white);
+            padding: 20px 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        .experience-badge .number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .experience-badge .text {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .about-content h2 {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: var(--gray-text);
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .about-list {
+            margin: 20px 0 30px;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+            color: var(--dark-text);
+        }
+
+        .about-list li .check-icon {
+            width: 24px;
+            height: 24px;
+            background: #e8f5e9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .about-list li .check-icon svg {
+            width: 14px;
+            height: 14px;
+            fill: var(--accent-green);
+        }
+
+        /* ==================== SERVICES SECTION ==================== */
+        .services-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 35px 25px;
+            border: 1px solid #eee;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: var(--accent-gold);
+            transition: height 0.4s ease;
+        }
+
+        .service-card:hover::before {
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .service-icon {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, #e8f0fe, #d4e4f7);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .service-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--primary-blue);
+        }
+
+        .service-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary-blue);
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--gray-text);
+            font-size: 0.92rem;
+            line-height: 1.7;
+        }
+
+        .service-card .read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 15px;
+            color: var(--accent-gold);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .service-card .read-more:hover {
+            color: var(--primary-blue);
+            gap: 10px;
+        }
+
+        /* ==================== STATS / COUNTER SECTION ==================== */
+        .stats-section {
+            padding: 60px 0;
+            background: var(--gradient-blue);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats-section::before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border: 2px solid rgba(255,255,255,0.05);
+            border-radius: 50%;
+            top: -200px;
+            right: -100px;
+        }
+
+        .stats-section::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 2px solid rgba(255,255,255,0.05);
+            border-radius: 50%;
+            bottom: -150px;
+            left: -50px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-item .stat-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 15px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stat-item .stat-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: var(--accent-gold);
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ==================== GST SECTION ==================== */
+        .gst-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .gst-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .gst-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 30px 25px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid #eee;
+            cursor: pointer;
+        }
+
+        .gst-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-blue);
+        }
+
+        .gst-card .gst-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--light-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+        }
+
+        .gst-card .gst-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: var(--primary-blue);
+        }
+
+        .gst-card h3 {
+            color: var(--primary-blue);
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+        }
+
+        .gst-card p {
+            color: var(--gray-text);
+            font-size: 0.88rem;
+        }
+
+        /* ==================== CALCULATOR SECTION ==================== */
+        .calculator-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .calc-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .calc-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .calc-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 20px;
+            background: var(--light-bg);
+            border-radius: 10px;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .calc-link:hover {
+            background: var(--white);
+            border-color: var(--accent-gold);
+            box-shadow: var(--shadow);
+            transform: translateX(5px);
+        }
+
+        .calc-link .calc-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--white);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .calc-link .calc-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--primary-blue);
+        }
+
+        .calc-link span {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--dark-text);
+        }
+
+        /* Interactive Calculator */
+        .calc-box {
+            background: var(--light-bg);
+            border-radius: 15px;
+            padding: 35px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .calc-box h3 {
+            color: var(--primary-blue);
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .calc-form-group {
+            margin-bottom: 20px;
+        }
+
+        .calc-form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--dark-text);
+        }
+
+        .calc-form-group input,
+        .calc-form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--white);
+        }
+
+        .calc-form-group input:focus,
+        .calc-form-group select:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(26,58,92,0.1);
+        }
+
+        .calc-result {
+            background: var(--gradient-blue);
+            color: var(--white);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .calc-result .result-amount {
+            font-size: 2rem;
+            font-weight: 800;
+        }
+
+        .calc-result .result-label {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        /* ==================== KNOWLEDGE BASE ==================== */
+        .knowledge-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .knowledge-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .knowledge-tab {
+            padding: 10px 25px;
+            border: 2px solid #ddd;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            background: var(--white);
+            color: var(--dark-text);
+        }
+
+        .knowledge-tab:hover,
+        .knowledge-tab.active {
+            background: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        .knowledge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .knowledge-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 25px;
+            transition: var(--transition);
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        .knowledge-card:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-3px);
+        }
+
+        .knowledge-card .date {
+            font-size: 0.8rem;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .knowledge-card h3 {
+            font-size: 1rem;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .knowledge-card p {
+            font-size: 0.88rem;
+            color: var(--gray-text);
+        }
+
+        /* ==================== BLOG SECTION ==================== */
+        .blog-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .blog-card {
+            border-radius: 12px;
+            overflow: hidden;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            transition: var(--transition);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .blog-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .blog-image-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .blog-image-placeholder svg {
+            width: 60px;
+            height: 60px;
+            fill: rgba(255,255,255,0.5);
+        }
+
+        .blog-body {
+            padding: 25px;
+        }
+
+        .blog-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 12px;
+            font-size: 0.82rem;
+            color: var(--gray-text);
+        }
+
+        .blog-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .blog-body h3 {
+            font-size: 1.1rem;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .blog-body p {
+            font-size: 0.9rem;
+            color: var(--gray-text);
+            margin-bottom: 15px;
+        }
+
+        /* ==================== TEAM SECTION ==================== */
+        .team-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .team-avatar {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #e8f0fe, #d4e4f7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-avatar svg {
+            width: 80px;
+            height: 80px;
+            fill: var(--primary-blue);
+            opacity: 0.4;
+        }
+
+        .team-social {
+            position: absolute;
+            bottom: -50px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            background: rgba(26,58,92,0.9);
+            transition: bottom 0.3s ease;
+        }
+
+        .team-card:hover .team-social {
+            bottom: 0;
+        }
+
+        .team-social a {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 0.85rem;
+            transition: var(--transition);
+        }
+
+        .team-social a:hover {
+            background: var(--accent-gold);
+        }
+
+        .team-info {
+            padding: 20px;
+        }
+
+        .team-info h3 {
+            font-size: 1.1rem;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+
+        .team-info p {
+            font-size: 0.85rem;
+            color: var(--gray-text);
+        }
+
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonials-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .testimonials-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial-item {
+            display: none;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .testimonial-item.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .testimonial-quote {
+            font-size: 3rem;
+            color: var(--accent-gold);
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            color: var(--gray-text);
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--gradient-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .testimonial-author-info h4 {
+            color: var(--primary-blue);
+            font-size: 1rem;
+        }
+
+        .testimonial-author-info p {
+            color: var(--gray-text);
+            font-size: 0.85rem;
+        }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .testimonial-nav .t-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .testimonial-nav .t-dot.active {
+            background: var(--primary-blue);
+        }
+
+        /* ==================== CAREER SECTION ==================== */
+        .career-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .career-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .career-content h2 {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .career-content p {
+            color: var(--gray-text);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .job-listing {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .job-item {
+            padding: 20px 25px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .job-item:last-child {
+            border-bottom: none;
+        }
+
+        .job-item:hover {
+            background: var(--light-bg);
+        }
+
+        .job-item h4 {
+            color: var(--primary-blue);
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .job-item .job-meta {
+            font-size: 0.82rem;
+            color: var(--gray-text);
+        }
+
+        .job-item .apply-btn {
+            padding: 8px 20px;
+            background: var(--primary-blue);
+            color: var(--white);
+            border-radius: 5px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .job-item .apply-btn:hover {
+            background: var(--accent-gold);
+        }
+
+        /* ==================== CONTACT SECTION ==================== */
+        .contact-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            padding-right: 30px;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+
+        .contact-info > p {
+            color: var(--gray-text);
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--light-bg);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--primary-blue);
+        }
+
+        .info-content h4 {
+            color: var(--primary-blue);
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .info-content p, .info-content a {
+            color: var(--gray-text);
+            font-size: 0.92rem;
+        }
+
+        .info-content a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: var(--light-bg);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .contact-form h3 {
+            color: var(--primary-blue);
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            color: var(--dark-text);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: var(--transition);
+            background: var(--white);
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(26,58,92,0.1);
+        }
+
+        /* ==================== MAP ==================== */
+        .map-section {
+            height: 300px;
+            background: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-text);
+            font-size: 1.2rem;
+            position: relative;
+        }
+
+        .map-placeholder {
+            text-align: center;
+        }
+
+        .map-placeholder svg {
+            width: 60px;
+            height: 60px;
+            fill: var(--primary-blue);
+            opacity: 0.3;
+            margin-bottom: 10px;
+        }
+
+        /* ==================== FOOTER ==================== */
+        .footer {
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: 60px 0 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-about .logo {
+            margin-bottom: 15px;
+        }
+
+        .footer-about .logo .logo-text h1 {
+            color: var(--white);
+        }
+
+        .footer-about .logo .logo-text span {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer-about p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+        }
+
+        .footer-social a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--accent-gold);
+            transform: translateY(-3px);
+        }
+
+        .footer h3 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--accent-gold);
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links li a {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links li a::before {
+            content: '›';
+            color: var(--accent-gold);
+        }
+
+        .footer-links li a:hover {
+            color: var(--accent-gold);
+            padding-left: 5px;
+        }
+
+        .footer-newsletter p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+            font-size: 0.9rem;
+        }
+
+        .newsletter-form input:focus {
+            outline: none;
+        }
+
+        .newsletter-form button {
+            padding: 12px 20px;
+            background: var(--accent-gold);
+            color: var(--white);
+            border: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            background: #b08a1f;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            color: rgba(255,255,255,0.6);
+            font-size: 0.85rem;
+        }
+
+        /* ==================== SCROLL TO TOP ==================== */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 45px;
+            height: 45px;
+            background: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 999;
+            box-shadow: var(--shadow);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: var(--accent-gold);
+            transform: translateY(-3px);
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 55px;
+            height: 55px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            box-shadow: 0 4px 15px rgba(37,211,102,0.4);
+            transition: var(--transition);
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn svg {
+            width: 30px;
+            height: 30px;
+            fill: white;
+        }
+
+        /* ==================== ANIMATIONS ==================== */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 1024px) {
+            .nav-menu > li > a {
+                padding: 22px 10px;
+                font-size: 0.82rem;
+            }
+
+            .slide-content h2 {
+                font-size: 2.2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .calc-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .calc-links {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar .container {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 85%;
+                max-width: 350px;
+                height: 100vh;
+                background: var(--white);
+                flex-direction: column;
+                padding: 70px 20px 30px;
+                box-shadow: -5px 0 20px rgba(0,0,0,0.15);
+                transition: right 0.3s ease;
+                overflow-y: auto;
+                z-index: 1000;
+                align-items: stretch;
+            }
+
+            .nav-menu.open {
+                right: 0;
+            }
+
+            .nav-menu > li > a {
+                padding: 15px 10px;
+                border-bottom: 1px solid #f0f0f0;
+            }
+
+            .dropdown {
+                position: static;
+                box-shadow: none;
+                border-top: none;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                display: none;
+                background: var(--light-bg);
+                border-radius: 8px;
+                margin: 5px 0;
+            }
+
+            .dropdown.open {
+                display: block;
+            }
+
+            .sub-dropdown {
+                position: static;
+                box-shadow: none;
+                border-top: none;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                display: none;
+                background: #e8ecf0;
+                margin: 5px 0;
+                border-radius: 8px;
+            }
+
+            .sub-dropdown.open {
+                display: block;
+            }
+
+            .hero-slider {
+                height: 400px;
+            }
+
+            .slide-content {
+                max-width: 100%;
+                padding: 0 30px;
+                text-align: center;
+            }
+
+            .slide-content h2 {
+                font-size: 1.8rem;
+            }
+
+            .slide-image {
+                display: none;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .career-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                padding-right: 0;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .calc-links {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            html {
+                font-size: 14px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-slider {
+                height: 350px;
+            }
+
+            .slide-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .calc-links {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 25px;
+            }
+
+            .knowledge-tabs {
+                gap: 5px;
+            }
+
+            .knowledge-tab {
+                padding: 8px 15px;
+                font-size: 0.82rem;
+            }
+        }
+
+        /* Mobile menu overlay */
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .menu-overlay.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Loading animation */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading-screen.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #eee;
+            border-top-color: var(--primary-blue);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- ==================== TOP BAR ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <a href="tel:+917661817764">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    +91 7661817764
+                </a>
+                <a href="mailto:info@cafirm.com">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    cabdr47@gmail.com
+                </a>
+                <span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                    Mon - Sat: 9:00 AM - 7:00 PM
+                </span>
+            </div>
+            <div class="top-bar-right">
+                <a href="#" class="social-icon" title="Facebook">f</a>
+                <a href="#" class="social-icon" title="Instagram">in</a>
+                <a href="#" class="social-icon" title="Twitter">X</a>
+                <a href="#" class="social-icon" title="LinkedIn">Li</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon">CA</div>
+                <div class="logo-text">
+                    <h1>BDR Associates</h1>
+                    <span>Chartered Accountants</span>
+                </div>
+            </a>
+
+            <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li>
+                        <a href="#about">About Us <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#team">Our Team</a></li>
+                            <li><a href="#">Gallery</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#services">Services <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Audit and Assurance Services</a></li>
+                            <li><a href="#">Risk Advisory Services</a></li>
+                            <li><a href="#">Direct Taxation Services</a></li>
+                            <li><a href="#">GST Advisory Services</a></li>
+                            <li><a href="#">Corporate Tax Advisory Services</a></li>
+                            <li><a href="#">Corporate Law &amp; Related Matters</a></li>
+                            <li><a href="#">Transaction Advisory Services</a></li>
+                            <li><a href="#">Business Process Outsourcing</a></li>
+                            <li><a href="#">Virtual CFO &amp; Strategic Advisory</a></li>
+                            <li><a href="#">Business Valuation Services</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#gst">GST <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a href="#">GST Portal</a></li>
+                            <li><a href="#">Acts</a></li>
+                            <li><a href="#">Rules</a></li>
+                            <li><a href="#">Circulars</a></li>
+                            <li><a href="#">Notifications</a></li>
+                            <li><a href="#">Forms</a></li>
+                            <li><a href="#">Orders</a></li>
+                            <li><a href="#">Instructions</a></li>
+                            <li><a href="#">HSN Code With Rate</a></li>
+                            <li><a href="#">SAC Code</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#knowledge">Knowledge Base <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a href="#">NewsFeed</a></li>
+                            <li class="has-sub">
+                                <a href="#">Tools</a>
+                                <ul class="sub-dropdown">
+                                    <li><a href="#">Pan Verification</a></li>
+                                    <li><a href="#">TAN Verification</a></li>
+                                    <li><a href="#">26AS View</a></li>
+                                    <li><a href="#">TDS Rates</a></li>
+                                </ul>
+                            </li>
+                            <li class="has-sub">
+                                <a href="#">Important Links</a>
+                                <ul class="sub-dropdown">
+                                    <li><a href="#">Income Tax</a></li>
+                                    <li><a href="#">GST Portal</a></li>
+                                    <li><a href="#">MCA</a></li>
+                                    <li><a href="#">ICAI</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Acts</a></li>
+                            <li><a href="#">Rules</a></li>
+                            <li><a href="#">Circulars</a></li>
+                            <li><a href="#">Notification</a></li>
+                            <li><a href="#">Forms</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#calculator">Calculator <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Kisan Vikas Patra</a></li>
+                            <li><a href="#">Get Number Of Installment</a></li>
+                            <li><a href="#">EMI Calculator</a></li>
+                            <li><a href="#">House Rent Allowance (HRA)</a></li>
+                            <li><a href="#">Fringe Benefit Tax (FBT)</a></li>
+                            <li><a href="#">Income Tax Calculator</a></li>
+                            <li><a href="#">Home Loan Calculator</a></li>
+                            <li><a href="#">Auto Loan Calculator</a></li>
+                            <li><a href="#">National Saving Certificates</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#career">Career</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- ==================== HERO SLIDER ==================== -->
+    <section class="hero-slider" id="home">
+        <div class="slide active">
+            <div class="slide-content">
+                <h2>Helping you,<br>achieve your Goals</h2>
+                <p>Trusted financial expertise for individuals and businesses. We provide comprehensive chartered accountancy services with excellence.</p>
+                <a href="#services" class="btn btn-primary">Our Services</a>
+            </div>
+            <div class="slide-image">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Target/Goal illustration -->
+                    <circle cx="200" cy="200" r="150" fill="none" stroke="#1a3a5c" stroke-width="2" stroke-dasharray="10 5" opacity="0.3"/>
+                    <circle cx="200" cy="200" r="120" fill="none" stroke="#1a3a5c" stroke-width="2" stroke-dasharray="10 5" opacity="0.2"/>
+                    <circle cx="200" cy="200" r="80" fill="#e8f0fe"/>
+                    <circle cx="200" cy="200" r="60" fill="#d4e4f7"/>
+                    <circle cx="200" cy="200" r="40" fill="#1a3a5c"/>
+                    <circle cx="200" cy="200" r="20" fill="#c69c2c"/>
+                    <line x1="200" y1="130" x2="200" y2="60" stroke="#c69c2c" stroke-width="3"/>
+                    <polygon points="190,65 200,40 210,65" fill="#c69c2c"/>
+                    <!-- Growth chart -->
+                    <polyline points="80,330 140,300 190,310 240,270 290,240 340,200" fill="none" stroke="#1a3a5c" stroke-width="3" opacity="0.4"/>
+                    <rect x="80" y="310" width="20" height="30" fill="#2c5f8a" opacity="0.5" rx="3"/>
+                    <rect x="130" y="290" width="20" height="50" fill="#2c5f8a" opacity="0.6" rx="3"/>
+                    <rect x="180" y="300" width="20" height="40" fill="#2c5f8a" opacity="0.7" rx="3"/>
+                    <rect x="230" y="260" width="20" height="80" fill="#2c5f8a" opacity="0.8" rx="3"/>
+                    <rect x="280" y="230" width="20" height="110" fill="#2c5f8a" opacity="0.9" rx="3"/>
+                    <rect x="330" y="190" width="20" height="150" fill="#1a3a5c" rx="3"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="slide-content">
+                <h2>From Complexity to Clarity,<br>we make it simple</h2>
+                <p>Expert guidance through complex tax regulations, compliance requirements, and financial planning for sustainable growth.</p>
+                <a href="#contact" class="btn btn-secondary">Get Consultation</a>
+            </div>
+            <div class="slide-image">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Puzzle illustration -->
+                    <rect x="80" y="80" width="110" height="110" rx="10" fill="#1a3a5c" opacity="0.8"/>
+                    <rect x="210" y="80" width="110" height="110" rx="10" fill="#2c5f8a" opacity="0.7"/>
+                    <rect x="80" y="210" width="110" height="110" rx="10" fill="#c69c2c" opacity="0.7"/>
+                    <rect x="210" y="210" width="110" height="110" rx="10" fill="#2e7d32" opacity="0.6"/>
+                    <!-- Arrow going up -->
+                    <line x1="320" y1="350" x2="350" y2="80" stroke="#1a3a5c" stroke-width="4"/>
+                    <polygon points="340,85 350,50 360,85" fill="#1a3a5c"/>
+                    <!-- Chart lines -->
+                    <polyline points="50,350 120,300 180,320 250,250 320,180" fill="none" stroke="#c69c2c" stroke-width="3" opacity="0.5"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="slide-content">
+                <h2>Reshaping challenges<br>in opportunities</h2>
+                <p>Strategic financial advisory and innovative solutions to transform your business challenges into growth opportunities.</p>
+                <a href="#about" class="btn btn-primary">Learn More</a>
+            </div>
+            <div class="slide-image">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Magnifying glass with growth -->
+                    <circle cx="180" cy="180" r="100" fill="none" stroke="#1a3a5c" stroke-width="4" opacity="0.3"/>
+                    <circle cx="180" cy="180" r="80" fill="#e8f0fe"/>
+                    <!-- Bar chart inside magnifier -->
+                    <rect x="130" y="200" width="20" height="40" fill="#2c5f8a" rx="2"/>
+                    <rect x="160" y="180" width="20" height="60" fill="#1a3a5c" rx="2"/>
+                    <rect x="190" y="160" width="20" height="80" fill="#c69c2c" rx="2"/>
+                    <rect x="220" y="140" width="20" height="100" fill="#2e7d32" rx="2"/>
+                    <!-- Handle -->
+                    <line x1="250" y1="260" x2="330" y2="340" stroke="#1a3a5c" stroke-width="8" stroke-linecap="round"/>
+                    <!-- Upward trend arrow -->
+                    <polyline points="130,220 160,195 190,175 220,155" fill="none" stroke="#c69c2c" stroke-width="3"/>
+                    <polygon points="215,150 230,145 220,160" fill="#c69c2c"/>
+                </svg>
+            </div>
+        </div>
+
+        <button class="slider-btn prev" id="sliderPrev" aria-label="Previous slide">&#8249;</button>
+        <button class="slider-btn next" id="sliderNext" aria-label="Next slide">&#8250;</button>
+
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURES STRIP ==================== 
+    <section class="features-strip">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#1a3a5c" stroke-width="3"/><path d="M32 18v14l10 6" fill="none" stroke="#1a3a5c" stroke-width="3" stroke-linecap="round"/><path d="M20 10l-4-4M44 10l4-4" stroke="#c69c2c" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Fast Loading</h3>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="4" fill="none" stroke="#1a3a5c" stroke-width="3"/><path d="M22 28l6 6 14-14" fill="none" stroke="#c69c2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 42h24M20 48h16" stroke="#1a3a5c" stroke-width="2" stroke-linecap="round" opacity="0.4"/></svg>
+                    </div>
+                    <h3>W3 Validated</h3>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="40" rx="4" fill="none" stroke="#1a3a5c" stroke-width="3"/><line x1="8" y1="22" x2="56" y2="22" stroke="#1a3a5c" stroke-width="2"/><circle cx="15" cy="17" r="2" fill="#c69c2c"/><circle cx="22" cy="17" r="2" fill="#c69c2c"/><rect x="16" y="28" width="14" height="10" rx="2" fill="#1a3a5c" opacity="0.3"/><rect x="34" y="28" width="14" height="4" rx="1" fill="#c69c2c" opacity="0.5"/><rect x="34" y="36" width="10" height="4" rx="1" fill="#1a3a5c" opacity="0.2"/></svg>
+                    </div>
+                    <h3>Creative Design</h3>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64"><rect x="20" y="6" width="24" height="42" rx="4" fill="none" stroke="#1a3a5c" stroke-width="3"/><line x1="20" y1="14" x2="44" y2="14" stroke="#1a3a5c" stroke-width="2"/><line x1="20" y1="40" x2="44" y2="40" stroke="#1a3a5c" stroke-width="2"/><circle cx="32" cy="45" r="2" fill="#c69c2c"/><rect x="6" y="18" width="12" height="20" rx="2" fill="none" stroke="#1a3a5c" stroke-width="2" opacity="0.5"/><rect x="46" y="14" width="14" height="24" rx="2" fill="none" stroke="#1a3a5c" stroke-width="2" opacity="0.5"/></svg>
+                    </div>
+                    <h3>Fully Responsive</h3>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <div class="about-image-placeholder">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="40" y="30" width="120" height="140" rx="10" fill="rgba(255,255,255,0.2)"/>
+                            <line x1="60" y1="60" x2="140" y2="60" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                            <line x1="60" y1="80" x2="120" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                            <line x1="60" y1="100" x2="130" y2="100" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                            <line x1="60" y1="120" x2="110" y2="120" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                            <circle cx="140" cy="140" r="25" fill="rgba(198,156,44,0.5)"/>
+                            <path d="M130 140l8 8 14-14" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="experience-badge">
+                        <div class="number">10+</div>
+                        <div class="text">Years Experience</div>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll">
+                    <h2>Welcome to Our CA Firm</h2>
+                    <p>We are a leading firm of Chartered Accountants providing comprehensive financial services to businesses of all sizes. With over 25 years of experience, we have built a reputation for delivering excellence in accounting, taxation, and advisory services.</p>
+                    <p>Our team of qualified professionals is dedicated to helping clients navigate complex financial landscapes with confidence and clarity.</p>
+                    <ul class="about-list">
+                        <li>
+                            <span class="check-icon">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Expert Team of Qualified Chartered Accountants
+                        </li>
+                        <li>
+                            <span class="check-icon">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Comprehensive Financial Advisory Services
+                        </li>
+                        <li>
+                            <span class="check-icon">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Timely Compliance &amp; Filing Assistance
+                        </li>
+                        <li>
+                            <span class="check-icon">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Personalized Solutions for Every Client
+                        </li>
+                        <li>
+                            <span class="check-icon">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Pan India Presence with Global Outlook
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Our Services</h2>
+                <p>Comprehensive financial solutions tailored to meet your business needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><path d="M12 6h24v36H12z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M18 14h12M18 20h12M18 26h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/><circle cx="34" cy="34" r="8" fill="#c69c2c" opacity="0.3"/><path d="M30 34l3 3 6-6" fill="none" stroke="#1a3a5c" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Audit &amp; Assurance</h3>
+                    <p>Comprehensive statutory and internal audit services ensuring transparency and compliance with regulatory requirements.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 18h36" stroke="currentColor" stroke-width="2"/><path d="M14 26h8M14 32h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/><circle cx="34" cy="30" r="6" fill="#c69c2c" opacity="0.3"/><text x="31" y="33" font-size="8" fill="#1a3a5c" font-weight="bold">₹</text></svg>
+                    </div>
+                    <h3>Direct Taxation</h3>
+                    <p>Expert income tax planning, filing, and advisory services for individuals, businesses, and corporate entities.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><path d="M24 4l18 10v20L24 44 6 34V14z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="14" y="28" font-size="12" fill="#1a3a5c" font-weight="bold">GST</text></svg>
+                    </div>
+                    <h3>GST Advisory</h3>
+                    <p>End-to-end GST compliance including registration, return filing, refund claims, and litigation support.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 22h16M16 28h12M16 34h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/><circle cx="36" cy="36" r="6" fill="#c69c2c" opacity="0.3"/></svg>
+                    </div>
+                    <h3>Corporate Law</h3>
+                    <p>Company incorporation, ROC compliance, annual filings, and corporate governance advisory services.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 14v10l7 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M16 8l-3-4M32 8l3-4" stroke="#c69c2c" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Risk Advisory</h3>
+                    <p>Comprehensive risk assessment, internal controls evaluation, and strategic risk management solutions.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><path d="M8 40V16l16-10 16 10v24" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="18" y="26" width="12" height="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="24" y1="26" x2="24" y2="40" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="20" r="4" fill="#c69c2c" opacity="0.3"/></svg>
+                    </div>
+                    <h3>Virtual CFO</h3>
+                    <p>Strategic financial planning, budgeting, MIS reporting, and CFO-level advisory on a virtual engagement basis.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><rect x="4" y="8" width="18" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="26" y="8" width="18" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 20h4M22 28h4" stroke="#c69c2c" stroke-width="2"/><text x="8" y="28" font-size="8" fill="#1a3a5c" opacity="0.4">A</text><text x="30" y="28" font-size="8" fill="#1a3a5c" opacity="0.4">B</text></svg>
+                    </div>
+                    <h3>Transaction Advisory</h3>
+                    <p>Due diligence, mergers &amp; acquisitions, business restructuring, and deal advisory services.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M18 16h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 22h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/><path d="M18 28h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.3"/><path d="M30 30l4 4 8-8" fill="none" stroke="#c69c2c" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Business Valuation</h3>
+                    <p>Professional business and asset valuation services for M&amp;A, litigation, taxation, and regulatory purposes.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M30 14l4-4M34 10h-4v4" stroke="#c69c2c" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>BPO Services</h3>
+                    <p>Outsourced accounting, bookkeeping, payroll processing, and back-office financial operations support.</p>
+                    <a href="#" class="read-more">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS SECTION ==================== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+                    </div>
+                    <div class="stat-number" data-count="250">250</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 22h16M16 28h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/></svg>
+                    </div>
+                    <div class="stat-number" data-count="150">150</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 48 48"><path d="M24 4l6 12 14 2-10 10 2 14-12-6-12 6 2-14-10-10 14-2z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+                    </div>
+                    <div class="stat-number" data-count="100">100</div>
+                    <div class="stat-label">Expert Professionals</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 24l6 6 10-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="stat-number" data-count="10">10</div>
+                    <div class="stat-label">Years of Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GST SECTION ==================== -->
+    <section class="gst-section" id="gst">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>GST Resources</h2>
+                <p>Complete GST information portal for your compliance needs</p>
+            </div>
+            <div class="gst-grid">
+                <div class="gst-card animate-on-scroll">
+                    <div class="gst-icon">
+                        <svg viewBox="0 0 48 48"><rect x="8" y="4" width="32" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 14h16M16 20h16M16 26h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>GST Portal</h3>
+                    <p>Access GST registration, returns, and compliance portal</p>
+                </div>
+                <div class="gst-card animate-on-scroll">
+                    <div class="gst-icon">
+                        <svg viewBox="0 0 48 48"><path d="M12 6h24v36H12z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="16" y="28" font-size="10" fill="#1a3a5c" opacity="0.5">Act</text></svg>
+                    </div>
+                    <h3>Acts &amp; Rules</h3>
+                    <p>Complete GST Acts and Rules reference library</p>
+                </div>
+                <div class="gst-card animate-on-scroll">
+                    <div class="gst-icon">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 14v10l8 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Circulars</h3>
+                    <p>Latest GST circulars and government notifications</p>
+                </div>
+                <div class="gst-card animate-on-scroll">
+                    <div class="gst-icon">
+                        <svg viewBox="0 0 48 48"><path d="M6 8h36v32H6z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 16h36" stroke="currentColor" stroke-width="2"/><path d="M16 8V4M32 8V4" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Forms &amp; Orders</h3>
+                    <p>Download GST forms, orders, and instructions</p>
+                </div>
+                <div class="gst-card animate-on-scroll">
+                    <div class="gst-icon">
+                        <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 18h32M18 8v32M28 8v32" stroke="currentColor" stroke-width="1.5" opacity="0.4"/></svg>
+                    </div>
+                    <h3>HSN / SAC Codes</h3>
+                    <p>Complete HSN and SAC code directory with GST rates</p>
+                </div>
+                <div class="gst-card animate-on-scroll">
+                    <div class="gst-icon">
+                        <svg viewBox="0 0 48 48"><path d="M24 4v12M4 24h12M24 44V32M44 24H32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="#c69c2c" opacity="0.3"/></svg>
+                    </div>
+                    <h3>Notifications</h3>
+                    <p>Stay updated with latest GST notifications and amendments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CALCULATOR SECTION ==================== -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Financial Calculators</h2>
+                <p>Quick and easy financial calculators for your planning needs</p>
+            </div>
+            <div class="calc-wrapper">
+                <div class="calc-links animate-on-scroll">
+                    <a href="#" class="calc-link">
+                        <div class="calc-icon">
+                            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                        </div>
+                        <span>Income Tax Calculator</span>
+                    </a>
+                    <a href="#" class="calc-link">
+                        <div class="calc-icon">
+                            <svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+                        </div>
+                        <span>EMI Calculator</span>
+                    </a>
+                    <a href="#" class="calc-link">
+                        <div class="calc-icon">
+                            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                        </div>
+                        <span>HRA Calculator</span>
+                    </a>
+                    <a href="#" class="calc-link">
+                        <div class="calc-icon">
+                            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+                        </div>
+                        <span>Home Loan Calculator</span>
+                    </a>
+                    <a href="#" class="calc-link">
+                        <div class="calc-icon">
+                            <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+                        </div>
+                        <span>Auto Loan Calculator</span>
+                    </a>
+                    <a href="#" class="calc-link">
+                        <div class="calc-icon">
+                            <svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg>
+                        </div>
+                        <span>NSC Calculator</span>
+                    </a>
+                </div>
+
+                <div class="calc-box animate-on-scroll">
+                    <h3>Quick EMI Calculator</h3>
+                    <div class="calc-form-group">
+                        <label for="loanAmount">Loan Amount (₹)</label>
+                        <input type="number" id="loanAmount" placeholder="e.g., 1000000" value="1000000">
+                    </div>
+                    <div class="calc-form-group">
+                        <label for="interestRate">Interest Rate (% per annum)</label>
+                        <input type="number" id="interestRate" placeholder="e.g., 8.5" value="8.5" step="0.1">
+                    </div>
+                    <div class="calc-form-group">
+                        <label for="loanTenure">Loan Tenure (Months)</label>
+                        <input type="number" id="loanTenure" placeholder="e.g., 60" value="60">
+                    </div>
+                    <button class="btn btn-primary" style="width:100%" onclick="calculateEMI()">Calculate EMI</button>
+                    <div class="calc-result" id="emiResult">
+                        <div class="result-label">Monthly EMI</div>
+                        <div class="result-amount" id="emiAmount">₹ 20,476</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KNOWLEDGE BASE ==================== -->
+    <section class="knowledge-section" id="knowledge">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Knowledge Base</h2>
+                <p>Stay updated with latest news, circulars, and notifications</p>
+            </div>
+            <div class="knowledge-tabs">
+                <span class="knowledge-tab active" data-tab="news">NewsFeed</span>
+                <span class="knowledge-tab" data-tab="circulars">Circulars</span>
+                <span class="knowledge-tab" data-tab="notifications">Notifications</span>
+                <span class="knowledge-tab" data-tab="acts">Acts &amp; Rules</span>
+            </div>
+            <div class="knowledge-grid" id="knowledgeGrid">
+                <div class="knowledge-card animate-on-scroll">
+                    <span class="date">July 20, 2025</span>
+                    <h3>New ITR Filing Deadline Extended for AY 2025-26</h3>
+                    <p>The CBDT has extended the deadline for filing Income Tax Returns for Assessment Year 2025-26.</p>
+                </div>
+                <div class="knowledge-card animate-on-scroll">
+                    <span class="date">July 18, 2025</span>
+                    <h3>GST Council 53rd Meeting Key Highlights</h3>
+                    <p>Major decisions on GST rate rationalization, compliance simplification, and new exemptions announced.</p>
+                </div>
+                <div class="knowledge-card animate-on-scroll">
+                    <span class="date">July 15, 2025</span>
+                    <h3>Changes in TDS/TCS Provisions from April 2025</h3>
+                    <p>Understanding the new TDS and TCS provisions as per the Finance Act 2025 amendments.</p>
+                </div>
+                <div class="knowledge-card animate-on-scroll">
+                    <span class="date">July 12, 2025</span>
+                    <h3>SEBI New Regulations for Listed Companies</h3>
+                    <p>SEBI introduces new corporate governance and disclosure requirements for listed entities.</p>
+                </div>
+                <div class="knowledge-card animate-on-scroll">
+                    <span class="date">July 10, 2025</span>
+                    <h3>MCA Compliance Calendar for FY 2025-26</h3>
+                    <p>Complete checklist of annual compliance deadlines under Companies Act 2013 for the current financial year.</p>
+                </div>
+                <div class="knowledge-card animate-on-scroll">
+                    <span class="date">July 8, 2025</span>
+                    <h3>New Audit Standards Issued by ICAI</h3>
+                    <p>ICAI releases revised Standards on Auditing applicable for audits beginning April 2025.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BLOG SECTION ==================== -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Latest From Our Blog</h2>
+                <p>Insights, updates, and expert opinions on finance and taxation</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card animate-on-scroll">
+                    <div class="blog-image">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #1a3a5c, #2c5f8a);">
+                            <svg viewBox="0 0 48 48"><path d="M12 6h24v36H12z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 16h12M18 22h12M18 28h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span>📅 July 19, 2025</span>
+                            <span>👤 CA Team</span>
+                        </div>
+                        <h3>Understanding the New Tax Regime vs Old Regime for FY 2025-26</h3>
+                        <p>A comprehensive comparison to help you choose the most beneficial tax regime for maximum savings.</p>
+                        <a href="#" class="read-more" style="color: var(--accent-gold); font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card animate-on-scroll">
+                    <div class="blog-image">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #2e7d32, #4caf50);">
+                            <svg viewBox="0 0 48 48"><path d="M24 4l18 10v20L24 44 6 34V14z" fill="none" stroke="currentColor" stroke-width="2"/><text x="14" y="28" font-size="10" fill="white" opacity="0.5">GST</text></svg>
+                        </div>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span>📅 July 15, 2025</span>
+                            <span>👤 Tax Expert</span>
+                        </div>
+                        <h3>GST Annual Return Filing: Complete Guide for GSTR-9 and GSTR-9C</h3>
+                        <p>Step-by-step guide for filing GST annual returns with common mistakes to avoid.</p>
+                        <a href="#" class="read-more" style="color: var(--accent-gold); font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card animate-on-scroll">
+                    <div class="blog-image">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #c69c2c, #daa520);">
+                            <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 20h16M16 26h16M16 32h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span>📅 July 10, 2025</span>
+                            <span>👤 Advisory</span>
+                        </div>
+                        <h3>Top 10 Tax-Saving Investment Options Under Section 80C</h3>
+                        <p>Explore the best investment options to save up to ₹1.5 lakhs under Section 80C of the Income Tax Act.</p>
+                        <a href="#" class="read-more" style="color: var(--accent-gold); font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TEAM SECTION ==================== -->
+    <section class="team-section" id="team">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Our Expert Team</h2>
+                <p>Meet the professionals behind our success</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="18" fill="currentColor"/><ellipse cx="50" cy="80" rx="30" ry="20" fill="currentColor"/></svg>
+                        <div class="team-social">
+                            <a href="#" title="LinkedIn">Li</a>
+                            <a href="#" title="Twitter">X</a>
+                            <a href="#" title="Email">@</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>CA Kavitha Reddy</h3>
+                        <p>Managing Partner</p>
+                    </div>
+                </div>
+
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="18" fill="currentColor"/><ellipse cx="50" cy="80" rx="30" ry="20" fill="currentColor"/></svg>
+                        <div class="team-social">
+                            <a href="#" title="LinkedIn">Li</a>
+                            <a href="#" title="Twitter">X</a>
+                            <a href="#" title="Email">@</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>CA Dileep Reddy</h3>
+                        <p>Senior Partner - Audit</p>
+                    </div>
+                </div>
+
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="18" fill="currentColor"/><ellipse cx="50" cy="80" rx="30" ry="20" fill="currentColor"/></svg>
+                        <div class="team-social">
+                            <a href="#" title="LinkedIn">Li</a>
+                            <a href="#" title="Twitter">X</a>
+                            <a href="#" title="Email">@</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>CA Dileep Reddy</h3>
+                        <p>Partner - Taxation</p>
+                    </div>
+                </div>
+
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="18" fill="currentColor"/><ellipse cx="50" cy="80" rx="30" ry="20" fill="currentColor"/></svg>
+                        <div class="team-social">
+                            <a href="#" title="LinkedIn">Li</a>
+                            <a href="#" title="Twitter">X</a>
+                            <a href="#" title="Email">@</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>CA Kavitha Reddy</h3>
+                        <p>Partner - GST Advisory</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>What Our Clients Say</h2>
+                <p>Trusted by thousands of businesses across India</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-item active">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Outstanding service! Their team handled our entire tax planning and compliance seamlessly. Highly professional and always available when needed. We've been working with them for over 10 years.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RK</div>
+                        <div class="testimonial-author-info">
+                            <h4>Ramesh Kapoor</h4>
+                            <p>Managing Director, Kapoor Industries</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Their GST advisory services helped us save significant costs and streamline our compliance process. The team's knowledge of the latest regulations is impressive. Truly a reliable partner.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div class="testimonial-author-info">
+                            <h4>Sunita Mehta</h4>
+                            <p>CEO, Mehta Enterprises Pvt. Ltd.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">As a startup, we needed reliable financial guidance. This CA firm provided exceptional support with company registration, compliance, and financial planning. They truly understand startups.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AJ</div>
+                        <div class="testimonial-author-info">
+                            <h4>Ankit Joshi</h4>
+                            <p>Founder, TechStart Solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav" id="testimonialNav">
+                <span class="t-dot active" data-index="0"></span>
+                <span class="t-dot" data-index="1"></span>
+                <span class="t-dot" data-index="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CAREER SECTION ==================== -->
+    <section class="career-section" id="career">
+        <div class="container">
+            <div class="career-grid">
+                <div class="career-content animate-on-scroll">
+                    <h2>Join Our Team</h2>
+                    <p>We are always looking for talented professionals who share our passion for excellence in accounting and financial services. Join our dynamic team and build a rewarding career.</p>
+                    <p>We offer competitive compensation, professional development opportunities, and a collaborative work environment that fosters growth and learning.</p>
+                    <a href="#contact" class="btn btn-primary">Send Your Resume</a>
+                </div>
+                <div class="job-listing animate-on-scroll">
+                    <div class="job-item">
+                        <div>
+                            <h4>Senior Audit Associate</h4>
+                            <span class="job-meta">Full Time | Hyderabad | 3-5 Years Exp</span>
+                        </div>
+                        <a href="#" class="apply-btn">Apply</a>
+                    </div>
+                    <div class="job-item">
+                        <div>
+                            <h4>GST Compliance Manager</h4>
+                            <span class="job-meta">Full Time | Hyderabad | 4-6 Years Exp</span>
+                        </div>
+                        <a href="#" class="apply-btn">Apply</a>
+                    </div>
+                    <div class="job-item">
+                        <div>
+                            <h4>Tax Consultant</h4>
+                            <span class="job-meta">Full Time | Hyderabad | 2-4 Years Exp</span>
+                        </div>
+                        <a href="#" class="apply-btn">Apply</a>
+                    </div>
+                    <div class="job-item">
+                        <div>
+                            <h4>Article Trainee</h4>
+                            <span class="job-meta">Internship | Hyderabad | Fresher</span>
+                        </div>
+                        <a href="#" class="apply-btn">Apply</a>
+                    </div>
+                    <div class="job-item">
+                        <div>
+                            <h4>Accounts Executive</h4>
+                            <span class="job-meta">Full Time | Hyderabad | 1-3 Years Exp</span>
+                        </div>
+                        <a href="#" class="apply-btn">Apply</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any queries or consultation</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <h2>Let's Start a Conversation</h2>
+                    <p>Whether you need tax planning advice, audit services, or any financial consultation, our team is here to help. Reach out to us and we'll get back to you promptly.</p>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Office Address</h4>
+                            <p>Sri Laxmi Nagar Colony<br>Boduppal, Hyderabad, Telangana - 500091, India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone Number</h4>
+                            <p><a href="tel:+917661817764">+91 7661817764</a></p>
+                            <p><a href="tel:+918099662974">+91 8099662974</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email Address</h4>
+                            <p><a href="mailto:cabdr47@gmail.com">cabdr47@gmail.com</a></p>
+                            <p><a href="mailto:support@cafirm.com">support@cafirm.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form animate-on-scroll">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 7661817764">
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="service">Service Required</label>
+                            <select id="service" name="service">
+                                <option value="">Select a Service</option>
+                                <option value="audit">Audit &amp; Assurance</option>
+                                <option value="tax">Income Tax Services</option>
+                                <option value="gst">GST Advisory</option>
+                                <option value="corporate">Corporate Law</option>
+                                <option value="advisory">Financial Advisory</option>
+                                <option value="valuation">Business Valuation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAP SECTION ==================== -->
+    <section class="map-section">
+        <div class="map-placeholder">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <p>Google Map Integration Area<br><small>CHCV+2CQ</small></p>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">CA</div>
+                        <div class="logo-text">
+                            <h1>BDR Associates</h1>
+                            <span>Chartered Accountants</span>
+                        </div>
+                    </a>
+                    <p>We are a leading Chartered Accountancy firm committed to providing the highest quality financial services. Our dedicated team of professionals ensures comprehensive solutions for all your financial needs.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" title="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="white" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="white" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="white"/></svg>
+                        </a>
+                        <a href="#" title="Twitter/X">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" title="LinkedIn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#career">Career</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Audit &amp; Assurance</a></li>
+                        <li><a href="#">Tax Advisory</a></li>
+                        <li><a href="#">GST Services</a></li>
+                        <li><a href="#">Company Law</a></li>
+                        <li><a href="#">Virtual CFO</a></li>
+                        <li><a href="#">Business Valuation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for latest updates on tax, GST, and financial regulations.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <div style="margin-top: 25px;">
+                        <h3>Important Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="https://www.incometax.gov.in" target="_blank" rel="noopener noreferrer">Income Tax Portal</a></li>
+                            <li><a href="https://www.gst.gov.in" target="_blank" rel="noopener noreferrer">GST Portal</a></li>
+                            <li><a href="https://www.mca.gov.in" target="_blank" rel="noopener noreferrer">MCA Portal</a></li>
+                            <li><a href="https://www.icai.org" target="_blank" rel="noopener noreferrer">ICAI</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2017 BDR Associates. All Rights Reserved. | Designed with Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SCROLL TO TOP ==================== -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+    <!-- ==================== WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/917661817764" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // ========== LOADING SCREEN ==========
+        window.addEventListener('load', function() {
+            var loadingScreen = document.getElementById('loadingScreen');
+            setTimeout(function() {
+                loadingScreen.classList.add('hidden');
+            }, 500);
+        });
+
+        // ========== MOBILE MENU ==========
+        var menuToggle = document.getElementById('menuToggle');
+        var navMenu = document.getElementById('navMenu');
+        var menuOverlay = document.getElementById('menuOverlay');
+
+        menuToggle.addEventListener('click', function() {
+            this.classList.toggle('active');
+            navMenu.classList.toggle('open');
+            menuOverlay.classList.toggle('open');
+            document.body.style.overflow = navMenu.classList.contains('open') ? 'hidden' : '';
+        });
+
+        menuOverlay.addEventListener('click', function() {
+            menuToggle.classList.remove('active');
+            navMenu.classList.remove('open');
+            menuOverlay.classList.remove('open');
+            document.body.style.overflow = '';
+        });
+
+        // Mobile dropdown toggle
+        var dropdownParents = navMenu.querySelectorAll('li');
+        dropdownParents.forEach(function(item) {
+            var link = item.querySelector('a');
+            var dropdown = item.querySelector('.dropdown, .sub-dropdown');
+            if (dropdown && link) {
+                link.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768 && dropdown) {
+                        e.preventDefault();
+                        dropdown.classList.toggle('open');
+                    }
+                });
+            }
+        });
+
+        // ========== HERO SLIDER ==========
+        var slides = document.querySelectorAll('.slide');
+        var dots = document.querySelectorAll('.slider-dots .dot');
+        var currentSlide = 0;
+        var slideInterval;
+
+        function showSlide(index) {
+            slides.forEach(function(s) { s.classList.remove('active'); });
+            dots.forEach(function(d) { d.classList.remove('active'); });
+            currentSlide = index;
+            if (currentSlide >= slides.length) currentSlide = 0;
+            if (currentSlide < 0) currentSlide = slides.length - 1;
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+
+        function nextSlide() { showSlide(currentSlide + 1); }
+        function prevSlide() { showSlide(currentSlide - 1); }
+
+        function startSlider() {
+            slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        function resetSlider() {
+            clearInterval(slideInterval);
+            startSlider();
+        }
+
+        document.getElementById('sliderNext').addEventListener('click', function() {
+            nextSlide();
+            resetSlider();
+        });
+
+        document.getElementById('sliderPrev').addEventListener('click', function() {
+            prevSlide();
+            resetSlider();
+        });
+
+        dots.forEach(function(dot) {
+            dot.addEventListener('click', function() {
+                showSlide(parseInt(this.getAttribute('data-slide')));
+                resetSlider();
+            });
+        });
+
+        startSlider();
+
+        // ========== SCROLL TO TOP ==========
+        var scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ========== STICKY HEADER ==========
+        var header = document.getElementById('header');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 100) {
+                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.12)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.08)';
+            }
+        });
+
+        // ========== SMOOTH SCROLL FOR NAV LINKS ==========
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                var targetId = this.getAttribute('href');
+                if (targetId.length > 1) {
+                    var target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        var headerHeight = header.offsetHeight;
+                        var targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+                        window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+
+                        // Close mobile menu
+                        menuToggle.classList.remove('active');
+                        navMenu.classList.remove('open');
+                        menuOverlay.classList.remove('open');
+                        document.body.style.overflow = '';
+                    }
+                }
+            });
+        });
+
+        // ========== ACTIVE NAV LINK ==========
+        var sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', function() {
+            var scrollPos = window.pageYOffset + 100;
+            sections.forEach(function(section) {
+                var top = section.offsetTop - 100;
+                var bottom = top + section.offsetHeight;
+                var id = section.getAttribute('id');
+                var navLink = document.querySelector('.nav-menu a[href="#' + id + '"]');
+                if (navLink) {
+                    if (scrollPos >= top && scrollPos < bottom) {
+                        document.querySelectorAll('.nav-menu > li > a').forEach(function(a) { a.classList.remove('active'); });
+                        navLink.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // ========== COUNTER ANIMATION ==========
+        function animateCounters() {
+            var counters = document.querySelectorAll('.stat-number');
+            counters.forEach(function(counter) {
+                var target = parseInt(counter.getAttribute('data-count'));
+                var duration = 2000;
+                var step = target / (duration / 16);
+                var current = 0;
+
+                function updateCounter() {
+                    current += step;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current).toLocaleString() + '+';
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target.toLocaleString() + '+';
+                    }
+                }
+                updateCounter();
+            });
+        }
+
+        // ========== SCROLL ANIMATIONS ==========
+        var animatedElements = document.querySelectorAll('.animate-on-scroll');
+        var counterAnimated = false;
+
+        function checkScroll() {
+            animatedElements.forEach(function(el) {
+                var rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 50) {
+                    el.classList.add('animated');
+                }
+            });
+
+            // Counter animation trigger
+            var statsSection = document.querySelector('.stats-section');
+            if (statsSection && !counterAnimated) {
+                var rect = statsSection.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    counterAnimated = true;
+                    animateCounters();
+                }
+            }
+        }
+
+        window.addEventListener('scroll', checkScroll);
+        window.addEventListener('load', checkScroll);
+
+        // ========== TESTIMONIALS SLIDER ==========
+        var testimonials = document.querySelectorAll('.testimonial-item');
+        var tDots = document.querySelectorAll('.t-dot');
+        var currentTestimonial = 0;
+
+        function showTestimonial(index) {
+            testimonials.forEach(function(t) { t.classList.remove('active'); });
+            tDots.forEach(function(d) { d.classList.remove('active'); });
+            currentTestimonial = index;
+            if (currentTestimonial >= testimonials.length) currentTestimonial = 0;
+            if (currentTestimonial < 0) currentTestimonial = testimonials.length - 1;
+            testimonials[currentTestimonial].classList.add('active');
+            tDots[currentTestimonial].classList.add('active');
+        }
+
+        tDots.forEach(function(dot) {
+            dot.addEventListener('click', function() {
+                showTestimonial(parseInt(this.getAttribute('data-index')));
+            });
+        });
+
+        setInterval(function() {
+            showTestimonial(currentTestimonial + 1);
+        }, 6000);
+
+        // ========== EMI CALCULATOR ==========
+        function calculateEMI() {
+            var P = parseFloat(document.getElementById('loanAmount').value);
+            var annualRate = parseFloat(document.getElementById('interestRate').value);
+            var N = parseInt(document.getElementById('loanTenure').value);
+
+            if (isNaN(P) || isNaN(annualRate) || isNaN(N) || P <= 0 || annualRate <= 0 || N <= 0) {
+                document.getElementById('emiAmount').textContent = 'Please enter valid values';
+                return;
+            }
+
+            var R = annualRate / 12 / 100;
+            var EMI = P * R * Math.pow(1 + R, N) / (Math.pow(1 + R, N) - 1);
+            document.getElementById('emiAmount').textContent = '₹ ' + Math.round(EMI).toLocaleString('en-IN');
+        }
+
+        // Calculate initial EMI
+        calculateEMI();
+
+        // ========== KNOWLEDGE BASE TABS ==========
+        var knowledgeTabs = document.querySelectorAll('.knowledge-tab');
+        knowledgeTabs.forEach(function(tab) {
+            tab.addEventListener('click', function() {
+                knowledgeTabs.forEach(function(t) { t.classList.remove('active'); });
+                this.classList.add('active');
+                // In a real application, this would filter/load content based on the tab
+            });
+        });
+
+        // ========== CONTACT FORM ==========
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            var form = event.target;
+            var formData = {
+                firstName: form.firstName.value,
+                lastName: form.lastName.value,
+                email: form.email.value,
+                phone: form.phone.value,
+                service: form.service.value,
+                message: form.message.value
+            };
+
+            // Simulate form submission
+            alert('Thank you, ' + formData.firstName + '! Your message has been sent successfully. Our team will contact you shortly.');
+            form.reset();
+        }
+    </script>
+</body>
+</html>
