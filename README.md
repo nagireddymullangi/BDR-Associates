@@ -1,10 +1,10 @@
 # BDR Associates Website
 
-Open `BDR_Associates.html` in a browser to view the home page.
+Open `index.html` in a browser to view the home page.
 
 ## Pages
 
-- `BDR_Associates.html` — home, Our Tech Edge, contact, careers, resources and calculator
+- `index.html` — home, Our Tech Edge, contact, careers, resources and calculator
 - `about.html` — firm overview and approach
 - `services.html` — service descriptions and contact links
 - `case-studies.html` — illustrative support scenarios with filters
