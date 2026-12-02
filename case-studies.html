@@ -7,6 +7,8 @@
     <meta name="author" content="BDR Associates">
     <meta name="theme-color" content="#1a3a5c">
     <title>Case Studies &amp; Support Areas | BDR Associates</title>
+    <link rel="icon" type="image/svg+xml" href="bdr-logo.svg">
+    <script>try{var t=localStorage.getItem('bdr-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
     <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -18,12 +20,22 @@
                 <a href="mailto:cabdr47@gmail.com">cabdr47@gmail.com</a>
                 <span>Mon - Sat: 9:00 AM - 7:00 PM</span>
             </div>
-            <div class="top-bar-right"><a class="top-bar-cta" href="index.html#contact">Schedule a consultation <span aria-hidden="true">→</span></a></div>
+            <div class="top-bar-right">
+                <div class="theme-switcher" role="group" aria-label="Color theme">
+                    <span class="theme-switcher-label">Theme</span>
+                    <button type="button" class="theme-btn" data-theme-value="navy" title="Classic Navy &amp; Gold" aria-label="Classic Navy &amp; Gold theme" aria-pressed="true"></button>
+                    <button type="button" class="theme-btn" data-theme-value="dark" title="Midnight Dark" aria-label="Midnight Dark theme" aria-pressed="false"></button>
+                    <button type="button" class="theme-btn" data-theme-value="emerald" title="Emerald &amp; Ivory" aria-label="Emerald &amp; Ivory theme" aria-pressed="false"></button>
+                    <button type="button" class="theme-btn" data-theme-value="plum" title="Royal Plum &amp; Rose" aria-label="Royal Plum &amp; Rose theme" aria-pressed="false"></button>
+                </div>
+                <a class="top-bar-cta" href="contact.html">Schedule a consultation <span aria-hidden="true">→</span></a>
+            </div>
         </div>
     </div>
+
     <header class="header" id="header">
         <div class="container">
-            <a href="index.html#home" class="logo" aria-label="BDR Associates home">
+            <a href="index.html" class="logo" aria-label="BDR Associates home">
                 <img class="logo-icon" src="ca-india-logo.png" alt="">
                 <div class="logo-text"><h1>BDR Associates</h1><span>Chartered Accountants</span></div>
             </a>
@@ -32,7 +44,7 @@
             </button>
             <nav aria-label="Main navigation">
                 <ul class="nav-menu" id="navMenu">
-                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li>
                         <a href="services.html">Services <span class="dropdown-arrow">▼</span></a>
@@ -45,23 +57,24 @@
                         </ul>
                     </li>
                     <li>
-                        <a href="index.html#gst">Resources <span class="dropdown-arrow">▼</span></a>
+                        <a href="resources.html">Resources <span class="dropdown-arrow">▼</span></a>
                         <ul class="dropdown">
-                            <li><a href="index.html#gst">GST Resources</a></li>
-                            <li><a href="index.html#knowledge">Tax &amp; Compliance Portals</a></li>
+                            <li><a href="resources.html#gst">GST Resources</a></li>
+                            <li><a href="resources.html#knowledge">Tax &amp; Compliance Portals</a></li>
                             <li><a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST Portal ↗</a></li>
                             <li><a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Income Tax Portal ↗</a></li>
                         </ul>
                     </li>
-                    <li><a href="index.html#calculator">Calculators</a></li>
+                    <li><a href="calculators.html">Calculators</a></li>
                     <li><a href="case-studies.html" class="active">Case Studies</a></li>
-                    <li><a href="index.html#career">Careers</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
     <div class="menu-overlay" id="menuOverlay"></div>
+
     <main id="main-content">
         <section class="page-hero">
             <div class="container">
@@ -72,6 +85,7 @@
                 <p class="page-stamp"><time datetime="2026-12-01">Page updated: 1 December 2026</time></p>
             </div>
         </section>
+
         <section class="services-section" aria-labelledby="case-heading">
             <div class="container">
                 <div class="section-title">
@@ -92,124 +106,65 @@
                     </label>
                 </div>
                 <div class="case-grid" id="caseGrid">
-                    <article class="case-card" id="tax-notices" data-category="tax" data-search="income tax notice assessment documentation response deadlines">
+                    <article class="case-card animate-on-scroll" id="tax-notices" data-category="tax" data-search="income tax notice assessment documentation response deadlines">
                         <span class="case-category">Income tax</span>
                         <h3>Responding to an income-tax notice</h3>
                         <p>A notice can raise questions about a return, a transaction or information reported by another party. Support may begin with understanding the notice and its due date.</p>
                         <ul><li>Review the notice and related filing records</li><li>Identify requested evidence and response timelines</li><li>Organise a fact-based reply for the client’s review</li></ul>
-                        <a class="read-more" href="index.html?service=tax#contact">Ask about tax notice support →</a>
+                        <a class="read-more" href="contact.html?service=tax">Ask about tax notice support →</a>
                     </article>
-                    <article class="case-card" id="gst-support" data-category="gst" data-search="gst returns input tax credit reconciliation mismatch notice">
+                    <article class="case-card animate-on-scroll" id="gst-support" data-category="gst" data-search="gst returns input tax credit reconciliation mismatch notice">
                         <span class="case-category">GST</span>
                         <h3>Reviewing GST return mismatches</h3>
                         <p>Differences between GST returns, books and supporting documents may need investigation before a filing or response is prepared.</p>
                         <ul><li>Compare return data with available records</li><li>List and examine material differences</li><li>Discuss correction and documentation options</li></ul>
-                        <a class="read-more" href="index.html?service=gst#contact">Ask about GST support →</a>
+                        <a class="read-more" href="contact.html?service=gst">Ask about GST support →</a>
                     </article>
-                    <article class="case-card" id="audit-support" data-category="audit" data-search="audit assurance records internal controls schedules evidence">
+                    <article class="case-card animate-on-scroll" id="audit-support" data-category="audit" data-search="audit assurance records internal controls schedules evidence">
                         <span class="case-category">Audit &amp; assurance</span>
                         <h3>Preparing records for an audit</h3>
                         <p>Well-organised records and clear ownership of requests help an organisation prepare for an audit engagement and address follow-up questions.</p>
                         <ul><li>Map key schedules and supporting documents</li><li>Review processes and relevant control records</li><li>Track information requests and open items</li></ul>
-                        <a class="read-more" href="index.html?service=audit#contact">Ask about audit support →</a>
+                        <a class="read-more" href="contact.html?service=audit">Ask about audit support →</a>
                     </article>
-                    <article class="case-card" id="corporate-compliance" data-category="corporate" data-search="company roc annual filing corporate governance statutory compliance">
+                    <article class="case-card animate-on-scroll" id="corporate-compliance" data-category="corporate" data-search="company roc annual filing corporate governance statutory compliance">
                         <span class="case-category">Corporate compliance</span>
                         <h3>Organising statutory company filings</h3>
                         <p>Companies may need to coordinate approvals, supporting records and filing dates across multiple statutory obligations.</p>
                         <ul><li>Review the relevant corporate records</li><li>Identify filing requirements and due dates</li><li>Prepare an organised compliance action list</li></ul>
-                        <a class="read-more" href="index.html?service=corporate#contact">Ask about corporate compliance →</a>
+                        <a class="read-more" href="contact.html?service=corporate">Ask about corporate compliance →</a>
                     </article>
                 </div>
                 <p id="noCaseResults" class="case-no-results" hidden>No matching support areas. Try another search or filter.</p>
             </div>
         </section>
+
         <section class="page-cta">
             <div class="container">
                 <h2>Need help with a specific matter?</h2>
                 <p>Contact BDR Associates to describe the issue, share the relevant dates and discuss what support may be appropriate.</p>
-                <a class="btn btn-primary" href="index.html#contact">Contact our team</a>
+                <a class="btn btn-primary" href="contact.html">Contact our team</a>
             </div>
         </section>
     </main>
+
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-about">
-                    <a href="index.html#home" class="logo" aria-label="BDR Associates home"><img class="logo-icon" src="ca-india-logo.png" alt=""><div class="logo-text"><h1>BDR Associates</h1><span>Chartered Accountants</span></div></a>
+                    <a href="index.html" class="logo" aria-label="BDR Associates home"><img class="logo-icon" src="ca-india-logo.png" alt=""><div class="logo-text"><h1>BDR Associates</h1><span>Chartered Accountants</span></div></a>
                     <p>Chartered accountancy services in Hyderabad, including audit, income tax, GST, compliance and financial advisory.</p>
-                    <div class="footer-social" role="group" aria-label="Social media and contact links"><a href="mailto:cabdr47@gmail.com" aria-label="Email BDR Associates">Email</a><a href="https://www.linkedin.com/in/ca-dileep-reddy-315559137/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/dileepreddy.baddam1" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/cadileepreddy?hvrq=czNnOGxxaGh3ZjFz" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://wa.me/917661817764" target="_blank" rel="noopener noreferrer" aria-label="Chat with BDR Associates on WhatsApp">WhatsApp</a></div>
+                    <div class="footer-social" role="group" aria-label="Social media and contact links"><a href="mailto:cabdr47@gmail.com">Email</a><a href="https://www.linkedin.com/in/ca-dileep-reddy-315559137/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/dileepreddy.baddam1" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/cadileepreddy?hvrq=czNnOGxxaGh3ZjFz" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://wa.me/917661817764" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
                 </div>
-                <div><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="index.html#career">Careers</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+                <div><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="resources.html">Resources</a></li><li><a href="calculators.html">Calculators</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
                 <div><h3>Service Areas</h3><ul class="footer-links"><li><a href="services.html#service-audit">Audit &amp; Assurance</a></li><li><a href="services.html#service-tax">Tax Advisory</a></li><li><a href="services.html#service-gst">GST Services</a></li><li><a href="services.html#service-corporate">Corporate Compliance</a></li><li><a href="services.html#service-cfo">Virtual CFO</a></li><li><a href="services.html#service-valuation">Business Valuation</a></li></ul></div>
                 <div><h3>Contact</h3><ul class="footer-links"><li><a href="tel:+917661817764">+91 76618 17764</a></li><li><a href="mailto:cabdr47@gmail.com">cabdr47@gmail.com</a></li><li>BDR Associates, CHCV+2CQ, Sri Laxmi Nagar Colony Rd, Srilaxmi Nagar, West Hanuman Nagar, Boduppal, Hyderabad, Telangana 500092</li></ul></div>
             </div>
         </div>
         <div class="footer-bottom"><div class="container"><p>&copy; <span class="current-year"></span> BDR Associates. All Rights Reserved.</p></div></div>
     </footer>
-    <script>
-        var menuToggle = document.getElementById('menuToggle');
-        var navMenu = document.getElementById('navMenu');
-        var menuOverlay = document.getElementById('menuOverlay');
-        function closeMenu() {
-            menuToggle.classList.remove('active');
-            menuToggle.setAttribute('aria-expanded', 'false');
-            navMenu.classList.remove('open');
-            menuOverlay.classList.remove('open');
-            document.body.style.overflow = '';
-        }
-        menuToggle.addEventListener('click', function() {
-            var open = !navMenu.classList.contains('open');
-            navMenu.classList.toggle('open', open);
-            menuOverlay.classList.toggle('open', open);
-            menuToggle.classList.toggle('active', open);
-            menuToggle.setAttribute('aria-expanded', String(open));
-            document.body.style.overflow = open ? 'hidden' : '';
-        });
-        menuOverlay.addEventListener('click', closeMenu);
-        navMenu.querySelectorAll('li').forEach(function(item) {
-            var link = item.querySelector(':scope > a');
-            var dropdown = item.querySelector(':scope > .dropdown');
-            if (link && dropdown) link.addEventListener('click', function(event) {
-                if (window.innerWidth <= 768) {
-                    event.preventDefault();
-                    dropdown.classList.toggle('open');
-                }
-            });
-        });
-        navMenu.querySelectorAll('.dropdown a').forEach(function(link) {
-            link.addEventListener('click', function() { if (window.innerWidth <= 768) closeMenu(); });
-        });
-        document.querySelectorAll('.current-year').forEach(function(el) { el.textContent = new Date().getFullYear(); });
 
-        var caseCards = Array.from(document.querySelectorAll('.case-card'));
-        var caseFilters = Array.from(document.querySelectorAll('.case-filter'));
-        var caseSearch = document.getElementById('caseSearch');
-        var noCaseResults = document.getElementById('noCaseResults');
-        var activeCaseFilter = 'all';
-        function filterCases() {
-            var query = caseSearch.value.trim().toLowerCase();
-            var visibleCount = 0;
-            caseCards.forEach(function(card) {
-                var categoryMatches = activeCaseFilter === 'all' || card.dataset.category === activeCaseFilter;
-                var queryMatches = !query || (card.dataset.search + ' ' + card.textContent).toLowerCase().includes(query);
-                card.hidden = !categoryMatches || !queryMatches;
-                if (!card.hidden) visibleCount += 1;
-            });
-            noCaseResults.hidden = visibleCount > 0;
-        }
-        caseFilters.forEach(function(button) {
-            button.addEventListener('click', function() {
-                activeCaseFilter = this.dataset.filter;
-                caseFilters.forEach(function(filter) {
-                    var isActive = filter === button;
-                    filter.classList.toggle('active', isActive);
-                    filter.setAttribute('aria-pressed', String(isActive));
-                });
-                filterCases();
-            });
-        });
-        caseSearch.addEventListener('input', filterCases);
-    </script>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+    <script src="site.js"></script>
 </body>
 </html>

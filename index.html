@@ -9,11 +9,11 @@
     <meta name="theme-color" content="#1a3a5c">
     <title>BDR Associates | Chartered Accountants in Hyderabad</title>
     <link rel="icon" type="image/svg+xml" href="bdr-logo.svg">
+    <script>try{var t=localStorage.getItem('bdr-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
     <link rel="stylesheet" href="site.css">
 </head>
 <body class="home-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <!-- Loading Screen -->
     <div class="loading-screen" id="loadingScreen">
         <div class="loader"></div>
     </div>
@@ -36,7 +36,14 @@
                 </span>
             </div>
             <div class="top-bar-right">
-                <a class="top-bar-cta" href="#contact">Schedule a consultation <span aria-hidden="true">→</span></a>
+                <div class="theme-switcher" role="group" aria-label="Color theme">
+                    <span class="theme-switcher-label">Theme</span>
+                    <button type="button" class="theme-btn" data-theme-value="navy" title="Classic Navy &amp; Gold" aria-label="Classic Navy &amp; Gold theme" aria-pressed="true"></button>
+                    <button type="button" class="theme-btn" data-theme-value="dark" title="Midnight Dark" aria-label="Midnight Dark theme" aria-pressed="false"></button>
+                    <button type="button" class="theme-btn" data-theme-value="emerald" title="Emerald &amp; Ivory" aria-label="Emerald &amp; Ivory theme" aria-pressed="false"></button>
+                    <button type="button" class="theme-btn" data-theme-value="plum" title="Royal Plum &amp; Rose" aria-label="Royal Plum &amp; Rose theme" aria-pressed="false"></button>
+                </div>
+                <a class="top-bar-cta" href="contact.html">Schedule a consultation <span aria-hidden="true">→</span></a>
             </div>
         </div>
     </div>
@@ -44,7 +51,7 @@
     <!-- ==================== HEADER ==================== -->
     <header class="header" id="header">
         <div class="container">
-            <a href="index.html#home" class="logo" aria-label="BDR Associates home">
+            <a href="index.html" class="logo" aria-label="BDR Associates home">
                 <img class="logo-icon" src="ca-india-logo.png" alt="">
                 <div class="logo-text">
                     <h1>BDR Associates</h1>
@@ -60,14 +67,13 @@
 
             <nav aria-label="Main navigation">
                 <ul class="nav-menu" id="navMenu">
-                    <li><a href="index.html#home" class="active">Home</a></li>
+                    <li><a href="index.html" class="active">Home</a></li>
                     <li>
                         <a href="about.html">About <span class="dropdown-arrow">▼</span></a>
                         <ul class="dropdown">
                             <li><a href="about.html">About BDR Associates</a></li>
                             <li><a href="about.html#approach">Our Approach</a></li>
                             <li><a href="about.html#tech-edge">Our Tech Edge</a></li>
-                            <li><a href="index.html#career">Careers</a></li>
                         </ul>
                     </li>
                     <li>
@@ -85,32 +91,25 @@
                         </ul>
                     </li>
                     <li>
-                        <a href="#gst">Resources <span class="dropdown-arrow">▼</span></a>
+                        <a href="resources.html">Resources <span class="dropdown-arrow">▼</span></a>
                         <ul class="dropdown">
-                            <li><a href="index.html#gst">GST Resources</a></li>
-                            <li><a href="index.html#knowledge">Tax &amp; Compliance Portals</a></li>
+                            <li><a href="resources.html#gst">GST Resources</a></li>
+                            <li><a href="resources.html#knowledge">Tax &amp; Compliance Portals</a></li>
                             <li><a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST Portal ↗</a></li>
                             <li><a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Income Tax Portal ↗</a></li>
                             <li><a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer">MCA Portal ↗</a></li>
                             <li><a href="https://www.icai.org/" target="_blank" rel="noopener noreferrer">ICAI ↗</a></li>
                         </ul>
                     </li>
-                    <li>
-                        <a href="index.html#calculator">Calculators <span class="dropdown-arrow">▼</span></a>
-                        <ul class="dropdown">
-                            <li><a href="index.html#loanAmount">Loan EMI Calculator</a></li>
-                            <li><a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Income Tax Portal ↗</a></li>
-                        </ul>
-                    </li>
+                    <li><a href="calculators.html">Calculators</a></li>
                     <li><a href="case-studies.html">Case Studies</a></li>
-                    <li><a href="index.html#career">Careers</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- Mobile Menu Overlay -->
     <div class="menu-overlay" id="menuOverlay"></div>
 
     <!-- ==================== HERO SLIDER ==================== -->
@@ -125,17 +124,14 @@
             </div>
             <div class="slide-image">
                 <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Target/Goal illustration -->
-                    <circle cx="200" cy="200" r="150" fill="none" stroke="#1a3a5c" stroke-width="2" stroke-dasharray="10 5" opacity="0.3"/>
-                    <circle cx="200" cy="200" r="120" fill="none" stroke="#1a3a5c" stroke-width="2" stroke-dasharray="10 5" opacity="0.2"/>
-                    <circle cx="200" cy="200" r="80" fill="#e8f0fe"/>
-                    <circle cx="200" cy="200" r="60" fill="#d4e4f7"/>
+                    <circle cx="200" cy="200" r="150" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="10 5" opacity="0.25"/>
+                    <circle cx="200" cy="200" r="120" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="10 5" opacity="0.18"/>
+                    <circle cx="200" cy="200" r="80" fill="#e8f0fe" opacity="0.7"/>
+                    <circle cx="200" cy="200" r="60" fill="#d4e4f7" opacity="0.8"/>
                     <circle cx="200" cy="200" r="40" fill="#1a3a5c"/>
                     <circle cx="200" cy="200" r="20" fill="#c69c2c"/>
                     <line x1="200" y1="130" x2="200" y2="60" stroke="#c69c2c" stroke-width="3"/>
                     <polygon points="190,65 200,40 210,65" fill="#c69c2c"/>
-                    <!-- Growth chart -->
-                    <polyline points="80,330 140,300 190,310 240,270 290,240 340,200" fill="none" stroke="#1a3a5c" stroke-width="3" opacity="0.4"/>
                     <rect x="80" y="310" width="20" height="30" fill="#2c5f8a" opacity="0.5" rx="3"/>
                     <rect x="130" y="290" width="20" height="50" fill="#2c5f8a" opacity="0.6" rx="3"/>
                     <rect x="180" y="300" width="20" height="40" fill="#2c5f8a" opacity="0.7" rx="3"/>
@@ -150,20 +146,16 @@
             <div class="slide-content">
                 <h2>Professional support<br>for complex matters</h2>
                 <p>Get clear guidance on tax and GST notices, statutory obligations and the financial decisions that affect your business.</p>
-                <a href="#contact" class="btn btn-secondary">Get Consultation</a>
+                <a href="contact.html" class="btn btn-secondary">Get Consultation</a>
             </div>
             <div class="slide-image">
                 <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Puzzle illustration -->
-                    <rect x="80" y="80" width="110" height="110" rx="10" fill="#1a3a5c" opacity="0.8"/>
-                    <rect x="210" y="80" width="110" height="110" rx="10" fill="#2c5f8a" opacity="0.7"/>
-                    <rect x="80" y="210" width="110" height="110" rx="10" fill="#c69c2c" opacity="0.7"/>
-                    <rect x="210" y="210" width="110" height="110" rx="10" fill="#2e7d32" opacity="0.6"/>
-                    <!-- Arrow going up -->
-                    <line x1="320" y1="350" x2="350" y2="80" stroke="#1a3a5c" stroke-width="4"/>
-                    <polygon points="340,85 350,50 360,85" fill="#1a3a5c"/>
-                    <!-- Chart lines -->
-                    <polyline points="50,350 120,300 180,320 250,250 320,180" fill="none" stroke="#c69c2c" stroke-width="3" opacity="0.5"/>
+                    <rect x="80" y="80" width="110" height="110" rx="10" fill="#1a3a5c" opacity="0.85"/>
+                    <rect x="210" y="80" width="110" height="110" rx="10" fill="#2c5f8a" opacity="0.75"/>
+                    <rect x="80" y="210" width="110" height="110" rx="10" fill="#c69c2c" opacity="0.75"/>
+                    <rect x="210" y="210" width="110" height="110" rx="10" fill="#2e7d32" opacity="0.65"/>
+                    <line x1="320" y1="350" x2="350" y2="80" stroke="#c69c2c" stroke-width="4"/>
+                    <polygon points="340,85 350,50 360,85" fill="#c69c2c"/>
                 </svg>
             </div>
         </div>
@@ -176,19 +168,13 @@
             </div>
             <div class="slide-image">
                 <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Magnifying glass with growth -->
-                    <circle cx="180" cy="180" r="100" fill="none" stroke="#1a3a5c" stroke-width="4" opacity="0.3"/>
-                    <circle cx="180" cy="180" r="80" fill="#e8f0fe"/>
-                    <!-- Bar chart inside magnifier -->
+                    <circle cx="180" cy="180" r="100" fill="none" stroke="currentColor" stroke-width="4" opacity="0.25"/>
+                    <circle cx="180" cy="180" r="80" fill="#e8f0fe" opacity="0.75"/>
                     <rect x="130" y="200" width="20" height="40" fill="#2c5f8a" rx="2"/>
                     <rect x="160" y="180" width="20" height="60" fill="#1a3a5c" rx="2"/>
                     <rect x="190" y="160" width="20" height="80" fill="#c69c2c" rx="2"/>
                     <rect x="220" y="140" width="20" height="100" fill="#2e7d32" rx="2"/>
-                    <!-- Handle -->
-                    <line x1="250" y1="260" x2="330" y2="340" stroke="#1a3a5c" stroke-width="8" stroke-linecap="round"/>
-                    <!-- Upward trend arrow -->
-                    <polyline points="130,220 160,195 190,175 220,155" fill="none" stroke="#c69c2c" stroke-width="3"/>
-                    <polygon points="215,150 230,145 220,160" fill="#c69c2c"/>
+                    <line x1="250" y1="260" x2="330" y2="340" stroke="#c69c2c" stroke-width="8" stroke-linecap="round"/>
                 </svg>
             </div>
         </div>
@@ -203,39 +189,7 @@
         </div>
     </section>
 
-    <!-- ==================== FEATURES STRIP ==================== 
-    <section class="features-strip">
-        <div class="container">
-            <div class="features-grid">
-                <div class="feature-card animate-on-scroll">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#1a3a5c" stroke-width="3"/><path d="M32 18v14l10 6" fill="none" stroke="#1a3a5c" stroke-width="3" stroke-linecap="round"/><path d="M20 10l-4-4M44 10l4-4" stroke="#c69c2c" stroke-width="2" stroke-linecap="round"/></svg>
-                    </div>
-                    <h3>Fast Loading</h3>
-                </div>
-                <div class="feature-card animate-on-scroll">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="4" fill="none" stroke="#1a3a5c" stroke-width="3"/><path d="M22 28l6 6 14-14" fill="none" stroke="#c69c2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 42h24M20 48h16" stroke="#1a3a5c" stroke-width="2" stroke-linecap="round" opacity="0.4"/></svg>
-                    </div>
-                    <h3>W3 Validated</h3>
-                </div>
-                <div class="feature-card animate-on-scroll">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="40" rx="4" fill="none" stroke="#1a3a5c" stroke-width="3"/><line x1="8" y1="22" x2="56" y2="22" stroke="#1a3a5c" stroke-width="2"/><circle cx="15" cy="17" r="2" fill="#c69c2c"/><circle cx="22" cy="17" r="2" fill="#c69c2c"/><rect x="16" y="28" width="14" height="10" rx="2" fill="#1a3a5c" opacity="0.3"/><rect x="34" y="28" width="14" height="4" rx="1" fill="#c69c2c" opacity="0.5"/><rect x="34" y="36" width="10" height="4" rx="1" fill="#1a3a5c" opacity="0.2"/></svg>
-                    </div>
-                    <h3>Creative Design</h3>
-                </div>
-                <div class="feature-card animate-on-scroll">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 64 64"><rect x="20" y="6" width="24" height="42" rx="4" fill="none" stroke="#1a3a5c" stroke-width="3"/><line x1="20" y1="14" x2="44" y2="14" stroke="#1a3a5c" stroke-width="2"/><line x1="20" y1="40" x2="44" y2="40" stroke="#1a3a5c" stroke-width="2"/><circle cx="32" cy="45" r="2" fill="#c69c2c"/><rect x="6" y="18" width="12" height="20" rx="2" fill="none" stroke="#1a3a5c" stroke-width="2" opacity="0.5"/><rect x="46" y="14" width="14" height="24" rx="2" fill="none" stroke="#1a3a5c" stroke-width="2" opacity="0.5"/></svg>
-                    </div>
-                    <h3>Fully Responsive</h3>
-                </div>
-            </div>
-        </div>
-    </section> -->
-
-    <!-- ==================== ABOUT SECTION ==================== -->
+    <!-- ==================== ABOUT PREVIEW ==================== -->
     <section class="about-section" id="about">
         <div class="container">
             <div class="about-grid">
@@ -243,11 +197,10 @@
                     <div class="about-image-placeholder">
                         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
                             <rect x="40" y="30" width="120" height="140" rx="10" fill="rgba(255,255,255,0.2)"/>
-                            <line x1="60" y1="60" x2="140" y2="60" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
-                            <line x1="60" y1="80" x2="120" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
-                            <line x1="60" y1="100" x2="130" y2="100" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
-                            <line x1="60" y1="120" x2="110" y2="120" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
-                            <circle cx="140" cy="140" r="25" fill="rgba(198,156,44,0.5)"/>
+                            <line x1="60" y1="60" x2="140" y2="60" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="60" y1="80" x2="120" y2="80" stroke="rgba(255,255,255,0.3)" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="60" y1="100" x2="130" y2="100" stroke="rgba(255,255,255,0.3)" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="140" cy="140" r="25" fill="rgba(198,156,44,0.85)"/>
                             <path d="M130 140l8 8 14-14" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
                         </svg>
                     </div>
@@ -261,143 +214,73 @@
                     <p>BDR Associates is a Chartered Accountancy firm based in Hyderabad, Telangana. We support individuals and businesses with audit, taxation, GST, corporate compliance and financial advisory services.</p>
                     <p>We focus on clear communication, careful documentation and practical guidance so you can understand your responsibilities and make informed decisions.</p>
                     <ul class="about-list">
-                        <li>
-                            <span class="check-icon">
-                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            </span>
-                            Audit and assurance support
-                        </li>
-                        <li>
-                            <span class="check-icon">
-                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            </span>
-                            Income tax and GST compliance
-                        </li>
-                        <li>
-                            <span class="check-icon">
-                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            </span>
-                            Corporate and regulatory matters
-                        </li>
-                        <li>
-                            <span class="check-icon">
-                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            </span>
-                            Financial and transaction advisory
-                        </li>
-                        <li>
-                            <span class="check-icon">
-                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            </span>
-                            Responsive service for individuals and businesses
-                        </li>
+                        <li><span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Audit and assurance support</li>
+                        <li><span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Income tax and GST compliance</li>
+                        <li><span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Corporate, Virtual CFO &amp; regulatory advisory</li>
                     </ul>
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="contact.html" class="btn btn-primary">Get In Touch</a>
                     <a href="about.html" class="about-page-link">About BDR Associates →</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== SERVICES SECTION ==================== -->
+    <!-- ==================== FEATURED SERVICES ==================== -->
     <section class="services-section" id="services">
         <div class="container">
             <div class="section-title animate-on-scroll">
-                <h2>Our Services</h2>
+                <h2>Our Core Services</h2>
                 <p>Comprehensive financial solutions tailored to meet your business needs</p>
-                <a href="services.html" class="section-link">View all services →</a>
+                <a href="services.html" class="section-link">Explore all 9 practice areas →</a>
             </div>
             <div class="services-grid">
-                <div class="service-card animate-on-scroll" id="service-audit">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><path d="M12 6h24v36H12z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M18 14h12M18 20h12M18 26h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/><circle cx="34" cy="34" r="8" fill="#c69c2c" opacity="0.3"/><path d="M30 34l3 3 6-6" fill="none" stroke="#1a3a5c" stroke-width="2" stroke-linecap="round"/></svg>
-                    </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-mark" aria-hidden="true">01</div>
                     <h3>Audit &amp; Assurance</h3>
-                    <p>Comprehensive statutory and internal audit services ensuring transparency and compliance with regulatory requirements.</p>
-                    <a href="services.html#service-audit" class="read-more">Explore this service →</a>
+                    <p>Independent statutory and internal audits to support reliable financial reporting and controls.</p>
+                    <a href="services.html#service-audit" class="read-more">View details →</a>
                 </div>
-
-                <div class="service-card animate-on-scroll" id="service-tax">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 18h36" stroke="currentColor" stroke-width="2"/><path d="M14 26h8M14 32h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/><circle cx="34" cy="30" r="6" fill="#c69c2c" opacity="0.3"/><text x="31" y="33" font-size="8" fill="#1a3a5c" font-weight="bold">₹</text></svg>
-                    </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-mark" aria-hidden="true">02</div>
                     <h3>Direct Taxation</h3>
-                    <p>Expert income tax planning, filing, and advisory services for individuals, businesses, and corporate entities.</p>
-                    <a href="services.html#service-tax" class="read-more">Explore this service →</a>
+                    <p>Income tax return filing, TDS compliance, tax planning, and assessment or notice support.</p>
+                    <a href="services.html#service-tax" class="read-more">View details →</a>
                 </div>
-
-                <div class="service-card animate-on-scroll" id="service-gst">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><path d="M24 4l18 10v20L24 44 6 34V14z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="14" y="28" font-size="12" fill="#1a3a5c" font-weight="bold">GST</text></svg>
-                    </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-mark" aria-hidden="true">03</div>
                     <h3>GST Advisory</h3>
-                    <p>End-to-end GST compliance including registration, return filing, refund claims, and litigation support.</p>
-                    <a href="services.html#service-gst" class="read-more">Explore this service →</a>
+                    <p>Registration, return compliance, ITC reconciliation, and GST audit or notice assistance.</p>
+                    <a href="services.html#service-gst" class="read-more">View details →</a>
                 </div>
-
-                <div class="service-card animate-on-scroll" id="service-corporate">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 22h16M16 28h12M16 34h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/><circle cx="36" cy="36" r="6" fill="#c69c2c" opacity="0.3"/></svg>
-                    </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-mark" aria-hidden="true">04</div>
                     <h3>Corporate Law</h3>
-                    <p>Company incorporation, ROC compliance, annual filings, and corporate governance advisory services.</p>
-                    <a href="services.html#service-corporate" class="read-more">Explore this service →</a>
+                    <p>Company incorporation, ROC filings, annual compliance, and statutory governance records.</p>
+                    <a href="services.html#service-corporate" class="read-more">View details →</a>
                 </div>
-
-                <div class="service-card animate-on-scroll" id="service-risk">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 14v10l7 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M16 8l-3-4M32 8l3-4" stroke="#c69c2c" stroke-width="2" stroke-linecap="round"/></svg>
-                    </div>
-                    <h3>Risk Advisory</h3>
-                    <p>Comprehensive risk assessment, internal controls evaluation, and strategic risk management solutions.</p>
-                    <a href="services.html#service-risk" class="read-more">Explore this service →</a>
-                </div>
-
-                <div class="service-card animate-on-scroll" id="service-cfo">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><path d="M8 40V16l16-10 16 10v24" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="18" y="26" width="12" height="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="24" y1="26" x2="24" y2="40" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="20" r="4" fill="#c69c2c" opacity="0.3"/></svg>
-                    </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-mark" aria-hidden="true">05</div>
                     <h3>Virtual CFO</h3>
-                    <p>Strategic financial planning, budgeting, MIS reporting, and CFO-level advisory on a virtual engagement basis.</p>
-                    <a href="services.html#service-cfo" class="read-more">Explore this service →</a>
+                    <p>Ongoing financial reporting, cash-flow planning, and management review for growing businesses.</p>
+                    <a href="services.html#service-cfo" class="read-more">View details →</a>
                 </div>
-
-                <div class="service-card animate-on-scroll" id="service-transaction">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><rect x="4" y="8" width="18" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="26" y="8" width="18" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 20h4M22 28h4" stroke="#c69c2c" stroke-width="2"/><text x="8" y="28" font-size="8" fill="#1a3a5c" opacity="0.4">A</text><text x="30" y="28" font-size="8" fill="#1a3a5c" opacity="0.4">B</text></svg>
-                    </div>
-                    <h3>Transaction Advisory</h3>
-                    <p>Due diligence, mergers &amp; acquisitions, business restructuring, and deal advisory services.</p>
-                    <a href="services.html#service-transaction" class="read-more">Explore this service →</a>
-                </div>
-
-                <div class="service-card animate-on-scroll" id="service-valuation">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M18 16h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 22h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/><path d="M18 28h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.3"/><path d="M30 30l4 4 8-8" fill="none" stroke="#c69c2c" stroke-width="2.5" stroke-linecap="round"/></svg>
-                    </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-mark" aria-hidden="true">06</div>
                     <h3>Business Valuation</h3>
-                    <p>Professional business and asset valuation services for M&amp;A, litigation, taxation, and regulatory purposes.</p>
-                    <a href="services.html#service-valuation" class="read-more">Explore this service →</a>
-                </div>
-
-                <div class="service-card animate-on-scroll" id="service-bpo">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M30 14l4-4M34 10h-4v4" stroke="#c69c2c" stroke-width="2" stroke-linecap="round"/></svg>
-                    </div>
-                    <h3>BPO Services</h3>
-                    <p>Outsourced accounting, bookkeeping, payroll processing, and back-office financial operations support.</p>
-                    <a href="services.html#service-bpo" class="read-more">Explore this service →</a>
+                    <p>Structured valuation and transaction advisory grounded in financial data and documentation.</p>
+                    <a href="services.html#service-valuation" class="read-more">View details →</a>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ==================== OUR TECH EDGE ==================== -->
     <section class="tech-edge-section" id="tech-edge" aria-labelledby="tech-edge-heading">
         <div class="container">
             <div class="section-title animate-on-scroll">
                 <p class="tech-edge-eyebrow">Practical digital support</p>
                 <h2 id="tech-edge-heading">Our Tech Edge</h2>
-                <p>Thoughtful use of digital workflows can make financial information easier to organize, reconcile and review. We adapt the approach to your requirements and existing systems.</p>
+                <p>Thoughtful use of digital workflows can make financial information easier to organize, reconcile and review.</p>
             </div>
             <div class="tech-edge-grid">
                 <article class="tech-edge-card animate-on-scroll">
@@ -429,42 +312,33 @@
                     <p>Choose practical digital processes to complement your existing systems and the agreed engagement scope.</p>
                 </article>
             </div>
-            <p class="tech-edge-note">Software and workflow choices are tailored to each engagement.</p>
             <div class="tech-edge-action">
-                <a href="#contact" class="btn btn-primary">Discuss your requirements</a>
+                <a href="about.html#approach" class="btn btn-primary">See our approach</a>
             </div>
         </div>
     </section>
 
-    <!-- ==================== STATS SECTION ==================== -->
+    <!-- ==================== STATS BAND ==================== -->
     <section class="stats-section">
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-item animate-on-scroll">
-                    <div class="stat-icon">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-                    </div>
+                    <div class="stat-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></div>
                     <div class="stat-number">Audit</div>
                     <div class="stat-label">Assurance &amp; reporting</div>
                 </div>
                 <div class="stat-item animate-on-scroll">
-                    <div class="stat-icon">
-                        <svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 22h16M16 28h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/></svg>
-                    </div>
+                    <div class="stat-icon"><svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 22h16M16 28h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.7"/></svg></div>
                     <div class="stat-number">Tax</div>
                     <div class="stat-label">Direct tax support</div>
                 </div>
                 <div class="stat-item animate-on-scroll">
-                    <div class="stat-icon">
-                        <svg viewBox="0 0 48 48"><path d="M24 4l6 12 14 2-10 10 2 14-12-6-12 6 2-14-10-10 14-2z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-                    </div>
+                    <div class="stat-icon"><svg viewBox="0 0 48 48"><path d="M24 4l6 12 14 2-10 10 2 14-12-6-12 6 2-14-10-10 14-2z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></div>
                     <div class="stat-number">GST</div>
                     <div class="stat-label">Registration &amp; compliance</div>
                 </div>
                 <div class="stat-item animate-on-scroll">
-                    <div class="stat-icon">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 24l6 6 10-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                    </div>
+                    <div class="stat-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 24l6 6 10-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                     <div class="stat-number">Advice</div>
                     <div class="stat-label">Business &amp; finance</div>
                 </div>
@@ -472,185 +346,12 @@
         </div>
     </section>
 
-    <!-- ==================== GST SECTION ==================== -->
-    <section class="gst-section" id="gst">
+    <!-- ==================== EXPLORE PAGES HUB ==================== -->
+    <section class="blog-section" id="explore">
         <div class="container">
             <div class="section-title animate-on-scroll">
-                <h2>GST Resources</h2>
-                <p>Official GST references and portals for common compliance tasks</p>
-            </div>
-            <div class="gst-grid">
-                <a class="gst-card animate-on-scroll" href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <div class="gst-icon">
-                        <svg viewBox="0 0 48 48"><rect x="8" y="4" width="32" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 14h16M16 20h16M16 26h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                    </div>
-                    <h3>GST Portal</h3>
-                    <p>Open the GST portal for registration, returns and taxpayer services. ↗</p>
-                </a>
-                <a class="gst-card animate-on-scroll" href="https://cbic-gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <div class="gst-icon">
-                        <svg viewBox="0 0 48 48"><path d="M12 6h24v36H12z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="16" y="28" font-size="10" fill="#1a3a5c" opacity="0.5">Act</text></svg>
-                    </div>
-                    <h3>Acts &amp; Rules</h3>
-                    <p>View GST law, rules and official guidance from CBIC. ↗</p>
-                </a>
-                <a class="gst-card animate-on-scroll" href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <div class="gst-icon">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 14v10l8 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-                    </div>
-                    <h3>Circulars</h3>
-                    <p>Find GST circulars, notifications and updates on official portals. ↗</p>
-                </a>
-                <a class="gst-card animate-on-scroll" href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <div class="gst-icon">
-                        <svg viewBox="0 0 48 48"><path d="M6 8h36v32H6z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 16h36" stroke="currentColor" stroke-width="2"/><path d="M16 8V4M32 8V4" stroke="currentColor" stroke-width="2"/></svg>
-                    </div>
-                    <h3>Forms &amp; Orders</h3>
-                    <p>Access forms, orders and filing services through the GST portal. ↗</p>
-                </a>
-                <a class="gst-card animate-on-scroll" href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <div class="gst-icon">
-                        <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 18h32M18 8v32M28 8v32" stroke="currentColor" stroke-width="1.5" opacity="0.4"/></svg>
-                    </div>
-                    <h3>HSN / SAC Codes</h3>
-                    <p>Refer to official tariff and classification resources from CBIC. ↗</p>
-                </a>
-                <a class="gst-card animate-on-scroll" href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <div class="gst-icon">
-                        <svg viewBox="0 0 48 48"><path d="M24 4v12M4 24h12M24 44V32M44 24H32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="#c69c2c" opacity="0.3"/></svg>
-                    </div>
-                    <h3>Notifications</h3>
-                    <p>Check current GST notifications and filing updates. ↗</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== CALCULATOR SECTION ==================== -->
-    <section class="calculator-section" id="calculator">
-        <div class="container">
-            <div class="section-title animate-on-scroll">
-                <h2>Loan EMI Calculator</h2>
-                <p>Estimate the monthly instalment for a home, vehicle or other reducing-balance loan</p>
-            </div>
-            <div class="calc-wrapper">
-                <div class="calc-links animate-on-scroll">
-                    <a href="https://www.incometax.gov.in/" class="calc-link" target="_blank" rel="noopener noreferrer">
-                        <div class="calc-icon">
-                            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
-                        </div>
-                        <span>Income Tax Portal</span>
-                    </a>
-                    <a href="#loanAmount" class="calc-link">
-                        <div class="calc-icon">
-                            <svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
-                        </div>
-                        <span>EMI Calculator</span>
-                    </a>
-                    <a href="https://www.incometax.gov.in/" class="calc-link" target="_blank" rel="noopener noreferrer">
-                        <div class="calc-icon">
-                            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
-                        </div>
-                        <span>HRA &amp; tax guidance</span>
-                    </a>
-                    <a href="#loanAmount" class="calc-link">
-                        <div class="calc-icon">
-                            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
-                        </div>
-                        <span>Home Loan Calculator</span>
-                    </a>
-                    <a href="#loanAmount" class="calc-link">
-                        <div class="calc-icon">
-                            <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
-                        </div>
-                        <span>Auto Loan Calculator</span>
-                    </a>
-                    <a href="https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx" class="calc-link" target="_blank" rel="noopener noreferrer">
-                        <div class="calc-icon">
-                            <svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg>
-                        </div>
-                        <span>Post Office Savings Schemes</span>
-                    </a>
-                </div>
-
-                <div class="calc-box animate-on-scroll">
-                    <h3>Monthly repayment estimate</h3>
-                    <div class="calc-form-group">
-                        <label for="loanAmount">Loan Amount (₹)</label>
-                        <input type="number" id="loanAmount" placeholder="e.g., 1000000" value="1000000" min="1" step="1000">
-                    </div>
-                    <div class="calc-form-group">
-                        <label for="interestRate">Interest Rate (% per annum)</label>
-                        <input type="number" id="interestRate" placeholder="e.g., 8.5" value="8.5" min="0" step="0.1">
-                    </div>
-                    <div class="calc-form-group">
-                        <label for="loanTenure">Loan Tenure (Months)</label>
-                        <input type="number" id="loanTenure" placeholder="e.g., 60" value="60" min="1" step="1">
-                    </div>
-                    <button class="btn btn-primary" style="width:100%" onclick="calculateEMI()">Calculate EMI</button>
-                    <div class="calc-result" id="emiResult">
-                        <div class="result-label">Monthly EMI</div>
-                        <div class="result-amount" id="emiAmount">₹ 20,476</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== KNOWLEDGE BASE ==================== -->
-    <section class="knowledge-section" id="knowledge">
-        <div class="container">
-            <div class="section-title animate-on-scroll">
-                <h2>Official Tax &amp; Compliance Resources</h2>
-                <p>Use these government and professional portals to access current forms, circulars and guidance</p>
-            </div>
-            <div class="knowledge-tabs">
-                <button type="button" class="knowledge-tab active" data-tab="all" aria-pressed="true">All resources</button>
-                <button type="button" class="knowledge-tab" data-tab="tax" aria-pressed="false">Income tax</button>
-                <button type="button" class="knowledge-tab" data-tab="gst" aria-pressed="false">GST</button>
-                <button type="button" class="knowledge-tab" data-tab="corporate" aria-pressed="false">Corporate &amp; professional</button>
-            </div>
-            <div class="knowledge-grid" id="knowledgeGrid">
-                <a class="knowledge-card animate-on-scroll" data-category="tax" href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <span class="date">Government portal ↗</span>
-                    <h3>Income Tax e-Filing</h3>
-                    <p>Access income tax return filing, account services, forms and taxpayer resources.</p>
-                </a>
-                <a class="knowledge-card animate-on-scroll" data-category="tax" href="https://www.incometax.gov.in/iec/foportal/help/all-topics" target="_blank" rel="noopener noreferrer">
-                    <span class="date">Government guidance ↗</span>
-                    <h3>Income Tax Help &amp; Guidance</h3>
-                    <p>Find official help topics and guidance for e-filing and related services.</p>
-                </a>
-                <a class="knowledge-card animate-on-scroll" data-category="gst" href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <span class="date">Government portal ↗</span>
-                    <h3>Goods &amp; Services Tax Portal</h3>
-                    <p>Access GST registration, return filing and taxpayer services.</p>
-                </a>
-                <a class="knowledge-card animate-on-scroll" data-category="gst" href="https://cbic-gst.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <span class="date">Government guidance ↗</span>
-                    <h3>CBIC GST Resources</h3>
-                    <p>Refer to central GST laws, rules, circulars and notifications published by CBIC.</p>
-                </a>
-                <a class="knowledge-card animate-on-scroll" data-category="corporate" href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer">
-                    <span class="date">Government portal ↗</span>
-                    <h3>Ministry of Corporate Affairs</h3>
-                    <p>Access company and LLP services, filings and official corporate information.</p>
-                </a>
-                <a class="knowledge-card animate-on-scroll" data-category="corporate" href="https://www.icai.org/" target="_blank" rel="noopener noreferrer">
-                    <span class="date">Professional body ↗</span>
-                    <h3>Institute of Chartered Accountants of India</h3>
-                    <p>Find professional announcements, standards and resources from ICAI.</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== BLOG SECTION ==================== -->
-    <section class="blog-section" id="cases">
-        <div class="container">
-            <div class="section-title animate-on-scroll">
-                <h2>How We Support Complex Matters</h2>
-                <p>Illustrative engagement areas, not client-specific case results</p>
+                <h2>Explore Tools &amp; Practice Pages</h2>
+                <p>Dedicated pages for compliance portals, financial calculators, case scenarios, and careers</p>
             </div>
             <div class="blog-grid">
                 <div class="blog-card animate-on-scroll">
@@ -660,273 +361,50 @@
                         </div>
                     </div>
                     <div class="blog-body">
-                        <div class="blog-meta">
-                            <span>Income tax</span>
-                            <span>Notice support</span>
-                        </div>
-                        <h3>Understanding a tax notice</h3>
-                        <p>Review the notice and relevant records, identify applicable timelines, and plan a clear, properly supported response.</p>
-                        <a href="case-studies.html#tax-notices" class="read-more" style="color: var(--accent-gold); font-weight: 600;">View support areas →</a>
+                        <div class="blog-meta"><span>Portals</span><span>GST &amp; Tax</span></div>
+                        <h3>Tax &amp; GST Resources</h3>
+                        <p>Direct links to GST, Income Tax, CBIC, MCA, and ICAI portals with category filtering.</p>
+                        <a href="resources.html" class="read-more">Open Resources →</a>
                     </div>
                 </div>
 
                 <div class="blog-card animate-on-scroll">
                     <div class="blog-image">
-                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #2e7d32, #4caf50);">
-                            <svg viewBox="0 0 48 48"><path d="M24 4l18 10v20L24 44 6 34V14z" fill="none" stroke="currentColor" stroke-width="2"/><text x="14" y="28" font-size="10" fill="white" opacity="0.5">GST</text></svg>
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #2e7d32, #0d9488);">
+                            <svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 14h16v6H16zM16 26h4M24 26h4M32 26h0M16 33h4M24 33h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
                         </div>
                     </div>
                     <div class="blog-body">
-                        <div class="blog-meta">
-                            <span>GST</span>
-                            <span>Reconciliation</span>
-                        </div>
-                        <h3>GST filing and reconciliation</h3>
-                        <p>Bring return data and supporting records together, identify mismatches, and address filing or notice requirements.</p>
-                        <a href="case-studies.html#gst-support" class="read-more" style="color: var(--accent-gold); font-weight: 600;">View support areas →</a>
+                        <div class="blog-meta"><span>Interactive</span><span>EMI &amp; GST</span></div>
+                        <h3>Financial Calculators</h3>
+                        <p>Calculate monthly loan EMIs with interest breakdowns or compute GST inclusive and exclusive totals.</p>
+                        <a href="calculators.html" class="read-more">Open Calculators →</a>
                     </div>
                 </div>
 
                 <div class="blog-card animate-on-scroll">
                     <div class="blog-image">
-                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #c69c2c, #daa520);">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #c69c2c, #d97706);">
                             <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 20h16M16 26h16M16 32h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
                         </div>
                     </div>
                     <div class="blog-body">
-                        <div class="blog-meta">
-                            <span>Audit</span>
-                            <span>Readiness</span>
-                        </div>
-                        <h3>Preparing for an audit</h3>
-                        <p>Organise schedules and evidence, understand key control requirements, and prepare for an efficient audit engagement.</p>
-                        <a href="case-studies.html#audit-support" class="read-more" style="color: var(--accent-gold); font-weight: 600;">View support areas →</a>
+                        <div class="blog-meta"><span>Scenarios</span><span>Support Areas</span></div>
+                        <h3>Case Studies &amp; Scenarios</h3>
+                        <p>Filter illustrative tax notice, GST reconciliation, audit readiness, and corporate filing workflows.</p>
+                        <a href="case-studies.html" class="read-more">View Case Studies →</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== TEAM SECTION ==================== -->
-    <section class="team-section" id="team">
+    <!-- ==================== PAGE CTA ==================== -->
+    <section class="page-cta">
         <div class="container">
-            <div class="section-title animate-on-scroll">
-                <h2>A clear, collaborative process</h2>
-                <p>Practical support starts with understanding your needs and keeping you informed</p>
-            </div>
-            <div class="team-grid">
-                <div class="team-card animate-on-scroll">
-                    <div class="team-avatar">
-                        <span class="team-step">01</span>
-                    </div>
-                    <div class="team-info">
-                        <h3>Understand your needs</h3>
-                        <p>We start by listening to your goals, questions and current challenges.</p>
-                    </div>
-                </div>
-
-                <div class="team-card animate-on-scroll">
-                    <div class="team-avatar">
-                        <span class="team-step">02</span>
-                    </div>
-                    <div class="team-info">
-                        <h3>Review the details</h3>
-                        <p>We consider the records, applicable requirements and relevant timelines.</p>
-                    </div>
-                </div>
-
-                <div class="team-card animate-on-scroll">
-                    <div class="team-avatar">
-                        <span class="team-step">03</span>
-                    </div>
-                    <div class="team-info">
-                        <h3>Agree on a plan</h3>
-                        <p>We explain the proposed scope, next steps and information required.</p>
-                    </div>
-                </div>
-
-                <div class="team-card animate-on-scroll">
-                    <div class="team-avatar">
-                        <span class="team-step">04</span>
-                    </div>
-                    <div class="team-info">
-                        <h3>Work with you</h3>
-                        <p>We provide ongoing guidance and keep communication clear throughout the engagement.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== TESTIMONIALS ==================== -->
-    <section class="testimonials-section">
-        <div class="container">
-            <div class="section-title animate-on-scroll">
-                <h2>Professional insight. Practical solutions.</h2>
-                <p>Tell us what you need help with and we will guide you to the right next step.</p>
-            </div>
-            <div class="testimonials-slider">
-                <div class="testimonial-item active">
-                    <p class="testimonial-text">Audit, income tax, GST, corporate compliance and advisory support for individuals and businesses.</p>
-                    <a href="index.html#contact" class="btn btn-primary">Talk to BDR Associates</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== CAREER SECTION ==================== -->
-    <section class="career-section" id="career">
-        <div class="container">
-            <div class="career-grid">
-                <div class="career-content animate-on-scroll">
-                    <h2>Join Our Team</h2>
-                    <p>Interested in a career in audit, taxation or accounting? We welcome enquiries from qualified professionals, graduates and article trainees.</p>
-                    <p>There are no specific vacancies listed here. Contact us with your profile to enquire about future opportunities.</p>
-                    <a href="mailto:cabdr47@gmail.com?subject=Career%20enquiry%20-%20BDR%20Associates" class="btn btn-primary">Email your profile</a>
-                </div>
-                <div class="job-listing animate-on-scroll">
-                    <div class="job-item">
-                        <div>
-                            <h4>Audit &amp; assurance</h4>
-                            <span class="job-meta">Enquiries welcome</span>
-                        </div>
-                        <a href="mailto:cabdr47@gmail.com?subject=Career%20enquiry%20-%20Audit" class="apply-btn">Enquire</a>
-                    </div>
-                    <div class="job-item">
-                        <div>
-                            <h4>Tax &amp; GST</h4>
-                            <span class="job-meta">Enquiries welcome</span>
-                        </div>
-                        <a href="mailto:cabdr47@gmail.com?subject=Career%20enquiry%20-%20Tax%20and%20GST" class="apply-btn">Enquire</a>
-                    </div>
-                    <div class="job-item">
-                        <div>
-                            <h4>Accounting &amp; compliance</h4>
-                            <span class="job-meta">Enquiries welcome</span>
-                        </div>
-                        <a href="mailto:cabdr47@gmail.com?subject=Career%20enquiry%20-%20Accounting" class="apply-btn">Enquire</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== CONTACT SECTION ==================== -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <div class="section-title animate-on-scroll">
-                <h2>Contact Us</h2>
-                <p>Get in touch with us for any queries or consultation</p>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-info animate-on-scroll">
-                    <h2>Let's Start a Conversation</h2>
-                    <p>Whether you need tax planning advice, audit services, or any financial consultation, our team is here to help. Reach out to us and we'll get back to you promptly.</p>
-
-                    <div class="info-item">
-                        <div class="info-icon">
-                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                        </div>
-                        <div class="info-content">
-                            <h4>Office Address</h4>
-                            <p>BDR Associates, CHCV+2CQ, Sri Laxmi Nagar Colony Rd, Srilaxmi Nagar, West Hanuman Nagar, Boduppal, Hyderabad, Telangana 500092</p>
-                        </div>
-                    </div>
-
-                    <div class="info-item">
-                        <div class="info-icon">
-                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                        </div>
-                        <div class="info-content">
-                            <h4>Phone Number</h4>
-                            <p><a href="tel:+917661817764">+91 76618 17764</a></p>
-                        </div>
-                    </div>
-
-                    <div class="info-item">
-                        <div class="info-icon">
-                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                        </div>
-                        <div class="info-content">
-                            <h4>Email Address</h4>
-                            <p><a href="mailto:cabdr47@gmail.com">cabdr47@gmail.com</a></p>
-                        </div>
-                    </div>
-
-                    <div class="info-item">
-                        <div class="info-icon">
-                            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
-                        </div>
-                        <div class="info-content">
-                            <h4>Working Hours</h4>
-                            <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
-                            <p>Sunday: Closed</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-form animate-on-scroll">
-                    <h3>Send Us a Message</h3>
-                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="firstName">First Name *</label>
-                                <input type="text" id="firstName" name="firstName" required placeholder="John">
-                            </div>
-                            <div class="form-group">
-                                <label for="lastName">Last Name *</label>
-                                <input type="text" id="lastName" name="lastName" required placeholder="Doe">
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="email">Email *</label>
-                                <input type="email" id="email" name="email" required placeholder="john@example.com">
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Phone *</label>
-                                <input type="tel" id="phone" name="phone" required placeholder="+91 7661817764">
-                            </div>
-                        </div>
-                        <div class="form-group full-width">
-                            <label for="service">Service Required</label>
-                            <select id="service" name="service">
-                                <option value="">Select a Service</option>
-                                <option value="audit">Audit &amp; Assurance</option>
-                                <option value="tax">Income Tax Services</option>
-                                <option value="gst">GST Advisory</option>
-                                <option value="corporate">Corporate Law</option>
-                                <option value="advisory">Risk &amp; Financial Advisory</option>
-                                <option value="valuation">Business Valuation</option>
-                                <option value="accounting">Accounting &amp; BPO</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-                        <div class="form-group full-width">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" required placeholder="Tell us about your requirements..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== MAP SECTION ==================== -->
-    <section class="map-section" aria-label="BDR Associates location">
-        <iframe
-            class="map-embed"
-            title="Map showing BDR Associates in Boduppal, Hyderabad"
-            src="https://www.google.com/maps?q=BDR+Associates%2C+CHCV%2B2CQ%2C+Sri+Laxmi+Nagar+Colony+Rd%2C+Srilaxmi+Nagar%2C+West+Hanuman+Nagar%2C+Boduppal%2C+Hyderabad%2C+Telangana+500092&amp;output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen>
-        </iframe>
-        <div class="map-caption container">
-            <p>BDR Associates, CHCV+2CQ, Sri Laxmi Nagar Colony Rd, Srilaxmi Nagar, West Hanuman Nagar, Boduppal, Hyderabad, Telangana 500092</p>
-            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=BDR+Associates%2C+CHCV%2B2CQ%2C+Sri+Laxmi+Nagar+Colony+Rd%2C+Srilaxmi+Nagar%2C+West+Hanuman+Nagar%2C+Boduppal%2C+Hyderabad%2C+Telangana+500092" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
+            <h2>Professional insight. Practical solutions.</h2>
+            <p>Tell us what you need help with and we will guide you to the right next step.</p>
+            <a href="contact.html" class="btn btn-primary">Schedule a Consultation</a>
         </div>
     </section>
     </main>
@@ -936,7 +414,7 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-about">
-                    <a href="index.html#home" class="logo" aria-label="BDR Associates home">
+                    <a href="index.html" class="logo" aria-label="BDR Associates home">
                         <img class="logo-icon" src="ca-india-logo.png" alt="">
                         <div class="logo-text">
                             <h1>BDR Associates</h1>
@@ -956,36 +434,35 @@
                 <div>
                     <h3>Quick Links</h3>
                     <ul class="footer-links">
-                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About Us</a></li>
                         <li><a href="services.html">Services</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="calculators.html">Calculators</a></li>
                         <li><a href="case-studies.html">Case Studies</a></li>
-                        <li><a href="index.html#knowledge">Resources</a></li>
-                        <li><a href="index.html#career">Careers</a></li>
-                        <li><a href="index.html#contact">Contact Us</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h3>Our Services</h3>
+                    <h3>Service Areas</h3>
                     <ul class="footer-links">
                         <li><a href="services.html#service-audit">Audit &amp; Assurance</a></li>
                         <li><a href="services.html#service-tax">Tax Advisory</a></li>
                         <li><a href="services.html#service-gst">GST Services</a></li>
-                        <li><a href="services.html#service-corporate">Company Law</a></li>
+                        <li><a href="services.html#service-corporate">Corporate Compliance</a></li>
                         <li><a href="services.html#service-cfo">Virtual CFO</a></li>
                         <li><a href="services.html#service-valuation">Business Valuation</a></li>
                     </ul>
                 </div>
 
-                <div class="footer-newsletter">
+                <div>
                     <h3>Contact</h3>
-                    <p>Have a question about a service or compliance matter? Get in touch with our Hyderabad office.</p>
                     <ul class="footer-links">
                         <li><a href="tel:+917661817764">+91 76618 17764</a></li>
                         <li><a href="mailto:cabdr47@gmail.com">cabdr47@gmail.com</a></li>
-                        <li><a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Income Tax Portal ↗</a></li>
-                        <li><a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST Portal ↗</a></li>
+                        <li>BDR Associates, CHCV+2CQ, Sri Laxmi Nagar Colony Rd, Srilaxmi Nagar, West Hanuman Nagar, Boduppal, Hyderabad, Telangana 500092</li>
                     </ul>
                 </div>
             </div>
@@ -997,306 +474,12 @@
         </div>
     </footer>
 
-    <!-- ==================== SCROLL TO TOP ==================== -->
     <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
 
-    <!-- ==================== WHATSAPP BUTTON ==================== -->
-    <a href="https://wa.me/917661817764" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+    <a href="https://wa.me/917661817764" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
         <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
 
-    <!-- ==================== JAVASCRIPT ==================== -->
-    <script>
-        // ========== LOADING SCREEN ==========
-        window.addEventListener('load', function() {
-            var loadingScreen = document.getElementById('loadingScreen');
-            setTimeout(function() {
-                loadingScreen.classList.add('hidden');
-            }, 500);
-        });
-
-        // ========== MOBILE MENU ==========
-        var menuToggle = document.getElementById('menuToggle');
-        var navMenu = document.getElementById('navMenu');
-        var menuOverlay = document.getElementById('menuOverlay');
-
-        menuToggle.addEventListener('click', function() {
-            this.classList.toggle('active');
-            navMenu.classList.toggle('open');
-            menuOverlay.classList.toggle('open');
-            var isOpen = navMenu.classList.contains('open');
-            this.setAttribute('aria-expanded', String(isOpen));
-            document.body.style.overflow = isOpen ? 'hidden' : '';
-        });
-
-        menuOverlay.addEventListener('click', function() {
-            menuToggle.classList.remove('active');
-            menuToggle.setAttribute('aria-expanded', 'false');
-            navMenu.classList.remove('open');
-            menuOverlay.classList.remove('open');
-            document.body.style.overflow = '';
-        });
-
-        // Mobile dropdown toggle
-        var dropdownParents = navMenu.querySelectorAll('li');
-        dropdownParents.forEach(function(item) {
-            var link = item.querySelector('a');
-            var dropdown = item.querySelector('.dropdown, .sub-dropdown');
-            if (dropdown && link) {
-                link.addEventListener('click', function(e) {
-                    if (window.innerWidth <= 768 && dropdown) {
-                        e.preventDefault();
-                        dropdown.classList.toggle('open');
-                    }
-                });
-            }
-        });
-
-        // ========== HERO SLIDER ==========
-        var slides = document.querySelectorAll('.slide');
-        var dots = document.querySelectorAll('.slider-dots .dot');
-        var currentSlide = 0;
-        var slideInterval;
-
-        function showSlide(index) {
-            slides.forEach(function(s) { s.classList.remove('active'); });
-            dots.forEach(function(d) {
-                d.classList.remove('active');
-                d.setAttribute('aria-current', 'false');
-            });
-            currentSlide = index;
-            if (currentSlide >= slides.length) currentSlide = 0;
-            if (currentSlide < 0) currentSlide = slides.length - 1;
-            slides[currentSlide].classList.add('active');
-            dots[currentSlide].classList.add('active');
-            dots[currentSlide].setAttribute('aria-current', 'true');
-        }
-
-        function nextSlide() { showSlide(currentSlide + 1); }
-        function prevSlide() { showSlide(currentSlide - 1); }
-
-        function startSlider() {
-            slideInterval = setInterval(nextSlide, 5000);
-        }
-
-        function resetSlider() {
-            clearInterval(slideInterval);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                startSlider();
-            }
-        }
-
-        document.getElementById('sliderNext').addEventListener('click', function() {
-            nextSlide();
-            resetSlider();
-        });
-
-        document.getElementById('sliderPrev').addEventListener('click', function() {
-            prevSlide();
-            resetSlider();
-        });
-
-        dots.forEach(function(dot) {
-            dot.addEventListener('click', function() {
-                showSlide(parseInt(this.getAttribute('data-slide')));
-                resetSlider();
-            });
-        });
-
-        startSlider();
-
-        // ========== SCROLL TO TOP ==========
-        var scrollTopBtn = document.getElementById('scrollTop');
-
-        window.addEventListener('scroll', function() {
-            if (window.pageYOffset > 300) {
-                scrollTopBtn.classList.add('visible');
-            } else {
-                scrollTopBtn.classList.remove('visible');
-            }
-        });
-
-        scrollTopBtn.addEventListener('click', function() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // ========== STICKY HEADER ==========
-        var header = document.getElementById('header');
-        window.addEventListener('scroll', function() {
-            if (window.pageYOffset > 100) {
-                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.12)';
-            } else {
-                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.08)';
-            }
-        });
-
-        // ========== SMOOTH SCROLL FOR NAV LINKS ==========
-        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
-            anchor.addEventListener('click', function(e) {
-                var targetId = this.getAttribute('href');
-                if (targetId.length > 1) {
-                    var target = document.querySelector(targetId);
-                    if (target) {
-                        e.preventDefault();
-                        var headerHeight = header.offsetHeight;
-                        var targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
-                        window.scrollTo({ top: targetPosition, behavior: 'smooth' });
-
-                        // Close mobile menu
-                        menuToggle.classList.remove('active');
-                        menuToggle.setAttribute('aria-expanded', 'false');
-                        navMenu.classList.remove('open');
-                        menuOverlay.classList.remove('open');
-                        document.body.style.overflow = '';
-                    }
-                }
-            });
-        });
-
-        // ========== ACTIVE NAV LINK ==========
-        var sections = document.querySelectorAll('section[id]');
-        window.addEventListener('scroll', function() {
-            var scrollPos = window.pageYOffset + 100;
-            sections.forEach(function(section) {
-                var top = section.offsetTop - 100;
-                var bottom = top + section.offsetHeight;
-                var id = section.getAttribute('id');
-                var navLink = document.querySelector('.nav-menu a[href="#' + id + '"]');
-                if (navLink) {
-                    if (scrollPos >= top && scrollPos < bottom) {
-                        document.querySelectorAll('.nav-menu > li > a').forEach(function(a) { a.classList.remove('active'); });
-                        navLink.classList.add('active');
-                    }
-                }
-            });
-        });
-
-        // ========== COUNTER ANIMATION ==========
-        function animateCounters() {
-            var counters = document.querySelectorAll('.stat-number');
-            counters.forEach(function(counter) {
-                var target = parseInt(counter.getAttribute('data-count'), 10);
-                if (isNaN(target)) return;
-                var duration = 2000;
-                var step = target / (duration / 16);
-                var current = 0;
-
-                function updateCounter() {
-                    current += step;
-                    if (current < target) {
-                        counter.textContent = Math.floor(current).toLocaleString() + '+';
-                        requestAnimationFrame(updateCounter);
-                    } else {
-                        counter.textContent = target.toLocaleString() + '+';
-                    }
-                }
-                updateCounter();
-            });
-        }
-
-        // ========== SCROLL ANIMATIONS ==========
-        var animatedElements = document.querySelectorAll('.animate-on-scroll');
-        var counterAnimated = false;
-
-        function checkScroll() {
-            animatedElements.forEach(function(el) {
-                var rect = el.getBoundingClientRect();
-                if (rect.top < window.innerHeight - 50) {
-                    el.classList.add('animated');
-                }
-            });
-
-            // Counter animation trigger
-            var statsSection = document.querySelector('.stats-section');
-            if (statsSection && !counterAnimated) {
-                var rect = statsSection.getBoundingClientRect();
-                if (rect.top < window.innerHeight - 100) {
-                    counterAnimated = true;
-                    animateCounters();
-                }
-            }
-        }
-
-        window.addEventListener('scroll', checkScroll);
-        window.addEventListener('load', checkScroll);
-
-        // ========== EMI CALCULATOR ==========
-        function calculateEMI() {
-            var P = parseFloat(document.getElementById('loanAmount').value);
-            var annualRate = parseFloat(document.getElementById('interestRate').value);
-            var N = parseInt(document.getElementById('loanTenure').value, 10);
-
-            if (isNaN(P) || isNaN(annualRate) || isNaN(N) || P <= 0 || annualRate < 0 || N <= 0) {
-                document.getElementById('emiAmount').textContent = 'Please enter valid values';
-                return;
-            }
-
-            var R = annualRate / 12 / 100;
-            var EMI = R === 0 ? P / N : P * R * Math.pow(1 + R, N) / (Math.pow(1 + R, N) - 1);
-            document.getElementById('emiAmount').textContent = '₹ ' + Math.round(EMI).toLocaleString('en-IN');
-        }
-
-        ['loanAmount', 'interestRate', 'loanTenure'].forEach(function(id) {
-            document.getElementById(id).addEventListener('input', calculateEMI);
-        });
-
-        // Calculate initial EMI
-        calculateEMI();
-
-        // ========== RESOURCE FILTERS ==========
-        var knowledgeTabs = document.querySelectorAll('.knowledge-tab');
-        var resourceCards = document.querySelectorAll('.knowledge-card');
-        knowledgeTabs.forEach(function(tab) {
-            tab.addEventListener('click', function() {
-                var category = this.getAttribute('data-tab');
-                knowledgeTabs.forEach(function(t) {
-                    t.classList.remove('active');
-                    t.setAttribute('aria-pressed', 'false');
-                });
-                this.classList.add('active');
-                this.setAttribute('aria-pressed', 'true');
-                resourceCards.forEach(function(card) {
-                    card.hidden = category !== 'all' && card.getAttribute('data-category') !== category;
-                });
-            });
-        });
-
-        document.querySelectorAll('[data-service]').forEach(function(link) {
-            link.addEventListener('click', function() {
-                document.getElementById('service').value = this.getAttribute('data-service');
-            });
-        });
-
-        // ========== CONTACT FORM ==========
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            var form = event.target;
-            var formData = new FormData(form);
-            var name = (formData.get('firstName') + ' ' + formData.get('lastName')).trim();
-            var service = formData.get('service') || 'General enquiry';
-            var subject = 'Website enquiry - ' + service;
-            var body = [
-                'Name: ' + name,
-                'Email: ' + formData.get('email'),
-                'Phone: ' + formData.get('phone'),
-                'Service: ' + service,
-                '',
-                'Message:',
-                formData.get('message')
-            ].join('\n');
-            document.getElementById('formStatus').textContent = 'Opening your email application with the enquiry details. Please send the draft to complete your enquiry.';
-            window.location.href = 'mailto:cabdr47@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-        }
-
-        var requestedService = new URLSearchParams(window.location.search).get('service');
-        var serviceSelect = document.getElementById('service');
-        if (requestedService && Array.prototype.some.call(serviceSelect.options, function(option) {
-            return option.value === requestedService;
-        })) {
-            serviceSelect.value = requestedService;
-        }
-
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-    </script>
+    <script src="site.js"></script>
 </body>
 </html>
